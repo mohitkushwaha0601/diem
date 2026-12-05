@@ -47,3 +47,16 @@ footer {border-top:1px solid var(--line);margin-top:16px}
  .dateline {padding:20px 0}
 }
 @media print {aside,header div,.dateline a,.neighbors {display:none}.layout {display:block}article {break-inside:auto}}
+
+/* Paired labels and answers in the four-part story analysis. */
+article dl > :nth-of-type(4n + 1) { --section-ink:#813322; --section-paper:#f5e8df; }
+:root[data-theme="dark"] article dl > :nth-of-type(4n + 1) { --section-ink:#ffb69f; --section-paper:#382b28; }
+article dl > :nth-of-type(4n + 2) { --section-ink:#26594c; --section-paper:#e6efe8; }
+:root[data-theme="dark"] article dl > :nth-of-type(4n + 2) { --section-ink:#aadbc2; --section-paper:#24352e; }
+article dl > :nth-of-type(4n + 3) { --section-ink:#294f70; --section-paper:#e7edf4; }
+:root[data-theme="dark"] article dl > :nth-of-type(4n + 3) { --section-ink:#b2d5f1; --section-paper:#27323e; }
+article dl > :nth-of-type(4n + 4) { --section-ink:#64436b; --section-paper:#f0e9f1; }
+:root[data-theme="dark"] article dl > :nth-of-type(4n + 4) { --section-ink:#dfbce6; --section-paper:#372c3a; }
+article dl > dt, article dl > dd { background:var(--section-paper); border-inline-start:3px solid var(--section-ink); }
+article dl > dt { color:var(--section-ink); padding:10px 16px 2px; margin:10px 0 0; }
+article dl > dd { color:var(--ink); padding:0 16px 12px; margin:0; }
