@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="3 December 2026 current affairs brief for SSB: facts, relevance, competing viewpoints, and discussion cues.">
+  <title>3 December 2026 | Current Affairs Brief</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink:#182c39;
+      --muted:#51626b;
+      --navy:#153a50;
+      --saffron:#c86529;
+      --green:#24715d;
+      --paper:#f5f3ed;
+      --line:#d9dfdc;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color:#125c75; text-underline-offset: 3px; }
+    a:focus-visible { outline:3px solid var(--saffron); outline-offset:3px; }
+    .wrap { width: min(1100px, calc(100% - 20px)); margin: auto; }
+    header {
+      background: var(--navy);
+      color:#fff;
+      border-bottom: 6px solid var(--saffron);
+      padding: 28px 0 24px;
+    }
+    .eyebrow {
+      margin:0 0 8px;
+      color:#ffd5aa;
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    h1 {
+      margin:0;
+      font:700 clamp(2rem,7vw,4.3rem)/1.08 Georgia, serif;
+    }
+    header p:last-child {
+      max-width:780px;
+      margin:16px 0 0;
+      color:#e1ebed;
+      font-size:0.98rem;
+    }
+    main { padding:20px 0 48px; }
+    .home-link {
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      margin:0 0 18px;
+      padding:10px 16px;
+      border-radius:999px;
+      background:var(--navy);
+      color:#fff;
+      font-size:.92rem;
+      font-weight:700;
+      text-decoration:none;
+    }
+    .home-link:hover { background:#1c4963; }
+    .intro {
+      background:#fff;
+      border:1px solid var(--line);
+      border-left:5px solid var(--green);
+      padding:18px 16px;
+      margin-bottom:18px;
+    }
+    .intro h2 { margin:0 0 8px; font-size:1.1rem; }
+    .intro p { margin:0 0 9px; }
+    .intro p:last-child { margin-bottom:0; }
+    nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin:0 0 18px;
+    }
+    nav a {
+      flex:1 1 calc(50% - 8px);
+      min-width:120px;
+      background:#e1ebe9;
+      padding:8px 12px;
+      border-radius:20px;
+      font-size:.87rem;
+      font-weight:650;
+      text-decoration:none;
+      text-align:center;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    article {
+      display:flex;
+      flex-direction:column;
+      min-width:0;
+      background:#fff;
+      border:1px solid var(--line);
+      border-top:4px solid var(--green);
+      border-radius:5px;
+      padding:18px;
+      box-shadow:0 3px 14px #172c390c;
+    }
+    .tag {
+      margin:0 0 9px;
+      color:var(--green);
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.1em;
+      text-transform:uppercase;
+    }
+    h2 {
+      margin:0 0 12px;
+      font:700 clamp(1.35rem,4vw,1.7rem)/1.25 Georgia,serif;
+    }
+    .summary {
+      margin:0;
+      padding:12px 14px;
+      background:#f2f6f4;
+      border-radius:4px;
+    }
+    .label { color:var(--navy); font-weight:750; }
+    dl { margin:13px 0; }
+    dt { font-weight:800; color:var(--navy); margin-top:12px; }
+    dd { margin:2px 0 0; color:var(--muted); }
+    .cue {
+      margin:auto 0 12px;
+      padding:12px 14px;
+      background:#fff1e3;
+      border-left:3px solid var(--saffron);
+    }
+    .source { margin:0; font-size:.85rem; overflow-wrap:anywhere; }
+    .explore { margin:0 0 10px; font-size:.85rem; color:var(--muted); }
+    .explore strong { color:var(--navy); }
+    .chip {
+      display:inline-block;
+      margin:4px 6px 0 0;
+      padding:3px 10px;
+      background:#eef3f1;
+      border:1px solid var(--line);
+      border-radius:999px;
+      font-size:.78rem;
+      font-weight:650;
+      color:var(--green);
+    }
+    .revision {
+      margin-top:26px;
+      background:var(--navy);
+      color:#fff;
+      padding:20px 18px;
+      border-radius:5px;
+    }
+    .revision h2 { margin-bottom:9px; }
+    .revision ol { margin:0; padding-left:23px; }
+    .revision li { margin:5px 0; }
+    footer {
+      border-top:1px solid var(--line);
+      padding:18px 0 28px;
+      color:var(--muted);
+      font-size:.85rem;
+    }
+    @media (min-width: 760px) {
+      .wrap { width:min(1100px,calc(100% - 36px)); }
+      header { padding:45px 0 40px; }
+      .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      article { padding:22px; }
+      .intro { padding:20px 24px; }
+      .revision { padding:24px; }
+      nav a { flex:0 0 auto; }
+    }
+    @media print {
+      body { background:#fff; }
+      header { padding:15px 0; }
+      article,.intro,.revision { break-inside:avoid; box-shadow:none; }
+      nav { display:none; }
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script src="../assets/theme.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Daily intelligence brief · Thursday, 3 December 2026 · India time</p>
+      <h1>The news, framed for SSB</h1>
+      <p>India • Defence • Geopolitics • International affairs • Politics • Economy • Sports.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <a class="home-link" href="../index.html" aria-label="Go to homepage">Home</a>
+
+    <section class="intro" aria-labelledby="method">
+      <h2 id="method">How to speak</h2>
+      <p>Use <strong>fact → stakeholders → why it matters → trade-off → practical conclusion</strong>. Distinguish a reported allegation from a finding; do not confuse an announced proposal with a completed outcome. Aim for a calm 30-45-second answer, not a memorised editorial.</p>
+    </section>
+
+    <nav aria-label="Jump to topics">
+      <a href="#parliament-vote">Parliament vote</a><a href="#us-trade-talks">US trade talks</a><a href="#army-procurement">Army procurement</a><a href="#disability-awards">Disability awards</a><a href="#services-survey">Services survey</a><a href="#bank-licences">Bank licences</a><a href="#model-risk">Model risk</a><a href="#importer-hedging">Importer hedging</a><a href="#cyber-resilience">Cyber resilience</a><a href="#capital-markets">Capital markets</a>
+    </nav>
+
+    <section class="grid" aria-label="Today's major headlines">
+      <article id="parliament-vote">
+        <p class="tag">01 / Parliament · Constitution</p>
+        <h2>Rajya Sabha approval clears parliamentary hurdle for electoral overhaul</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The Rajya Sabha approved the legislation to expand legislatures and redraw electoral constituencies. Both houses had now acted on a package linked to women’s reservation. Passage through Parliament advances the process, but a parliamentary vote does not itself allocate new seats to individual states or settle constituency boundaries.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Since Wednesday’s debate, the upper house voted to approve the package.</dd>
+          <dt>Why it matters</dt><dd>A change to the size and composition of legislatures affects the balance of representation for years.</dd>
+          <dt>India's stance</dt><dd>State ratification of the constitutional change and implementation of delimitation are distinct stages.</dd>
+          <dt>Competing viewpoints</dt><dd>Supporters expect better representation. Critics seek safeguards for states and an impartial boundary process.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Put parliamentary passage, state ratification and implementation in sequence.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Constitution</span> <span class="chip">Ratification</span> <span class="chip">Delimitation</span></p>
+        <p class="source">Sources: <a href="https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/">Reuters, 3 Dec</a>; <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345197">PIB, 3 Dec</a>.</p>
+      </article>
+      <article id="us-trade-talks">
+        <p class="tag">02 / Geopolitics · Trade</p>
+        <h2>India reports progress in talks with US trade negotiators</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> India’s Commerce Ministry gave a positive account of meetings with US negotiators held in New Delhi from 30 November to 2 December. Officials described progress in the discussions without announcing a signed pact or a tariff schedule. Exporters still had to plan around the duties actually in force.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The Indian government issued its assessment after the visiting delegation’s talks ended.</dd>
+          <dt>Why it matters</dt><dd>A joint negotiating process can reduce uncertainty, but commercial decisions depend on binding terms.</dd>
+          <dt>India's stance</dt><dd>Indian exporters want predictable access while domestic producers may seek protection in sensitive sectors.</dd>
+          <dt>Competing viewpoints</dt><dd>Faster agreement could improve certainty. Detailed negotiation can protect sectors exposed to sudden competition.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Explain the difference between an official readout and a tariff notification.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Trade talks</span> <span class="chip">Tariffs</span> <span class="chip">Market access</span></p>
+        <p class="source">Sources: <a href="https://www.reuters.com/world/india/india-flags-positive-signs-us-trade-talks-new-delhi-2026-12-03/">Reuters, 3 Dec</a>; <a href="https://indianexpress.com/article/business/economy/india-us-trade-talks-forward-looking-deliberations-10989873/">The Indian Express, 3 Dec</a>.</p>
+      </article>
+      <article id="army-procurement">
+        <p class="tag">03 / Defence · Industry</p>
+        <h2>Ministry signs ₹767 crore Army equipment contract with BEML</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The Defence Ministry signed a contract worth about ₹767 crore with BEML for self-propelled mine buriers for the Army. The procurement provides a concrete example of the difference between clearance for a proposal, award of a contract and delivery of equipment accepted by the customer.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The ministry and BEML signed the procurement agreement in New Delhi.</dd>
+          <dt>Why it matters</dt><dd>A signed contract establishes obligations that an initial approval does not.</dd>
+          <dt>India's stance</dt><dd>Domestic suppliers can develop production and maintenance capacity when orders are backed by clear acceptance criteria.</dd>
+          <dt>Competing viewpoints</dt><dd>Local sourcing supports industrial capacity, while readiness depends on quality, support and delivery.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Explain where contract signature sits between approval and entry into service.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">BEML</span> <span class="chip">Acquisition</span> <span class="chip">Industrial capacity</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345158">PIB, 3 Dec</a>.</p>
+      </article>
+      <article id="disability-awards">
+        <p class="tag">04 / Society · Accessibility</p>
+        <h2>President honours individuals and institutions working on disability inclusion</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> President Droupadi Murmu presented the national disability empowerment awards in New Delhi on the International Day of Persons with Disabilities. Recognising achievement draws attention to people and institutions doing this work. For public authorities, the harder question is whether everyday services can be used independently and with dignity.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The president presented the 2026 awards on 3 December.</dd>
+          <dt>Why it matters</dt><dd>Awards can make successful approaches visible to other schools, employers and public bodies.</dd>
+          <dt>India's stance</dt><dd>Accessibility in India includes transport, government buildings and digital services in multiple languages.</dd>
+          <dt>Competing viewpoints</dt><dd>Recognition can change attitudes. Lasting inclusion also requires budgets, standards and enforcement.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Suggest one way a district could audit a public service with disabled residents.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Accessibility</span> <span class="chip">Inclusion</span> <span class="chip">Public services</span></p>
+        <p class="source">Sources: <a href="https://www.presidentofindia.gov.in/press_releases/president-india-presents-national-awards-empowerment-persons-disabilities-year-2026">President of India, 3 Dec</a>; <a href="https://www.presidentofindia.gov.in/node/25899">President of India, 3 Dec</a>.</p>
+      </article>
+      <article id="services-survey">
+        <p class="tag">05 / Economy · Services</p>
+        <h2>India’s services PMI reaches a five-month high</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> India’s services purchasing managers’ index reached 56.0 in November, up from 55.8 in October, as surveyed firms reported stronger new business. The change followed the manufacturing survey published earlier in the week. The two series cover different firms but together offer a timely view of domestic demand.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The November services survey indicated a slightly faster expansion.</dd>
+          <dt>Why it matters</dt><dd>Services account for activities ranging from transport and finance to professional support.</dd>
+          <dt>India's stance</dt><dd>Indian policymakers can compare the survey with hiring and official output before judging the breadth of growth.</dd>
+          <dt>Competing viewpoints</dt><dd>Rising orders suggest resilience, but a survey index gives neither rupee output nor a direct employment count.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Explain why a reading of 56 is compatible with modest overall growth.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Services</span> <span class="chip">PMI</span> <span class="chip">New business</span></p>
+        <p class="source">Source: <a href="https://www.financialexpress.com/business/industry-november-pmi-rises-to-56-services-sector-growth-hits-5-month-high-4400504/">Financial Express, 3 Dec</a>.</p>
+      </article>
+      <article id="bank-licences">
+        <p class="tag">06 / Economy · Banking</p>
+        <h2>RBI issues amended pathway for small finance banks seeking universal licences</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The RBI issued amended guidelines covering voluntary transition from a small finance bank to a universal bank. The release concerns the process under which eligible banks may seek a change in status. Publication of the guidelines does not mean that any particular lender has secured a universal banking licence.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The RBI listed the amended licensing guidelines among its 3 December decisions.</dd>
+          <dt>Why it matters</dt><dd>A broader banking mandate changes both business opportunities and supervisory responsibilities.</dd>
+          <dt>India's stance</dt><dd>Small finance banks have an inclusion role, so changes in their customer mix deserve attention.</dd>
+          <dt>Competing viewpoints</dt><dd>A broader licence can support growth. Supervisors must judge governance and the ability to manage new risks.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Distinguish eligibility to apply from approval to operate.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Bank licensing</span> <span class="chip">Financial inclusion</span> <span class="chip">Supervision</span></p>
+        <p class="source">Source: <a href="https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64112">RBI, 3 Dec</a>.</p>
+      </article>
+      <article id="model-risk">
+        <p class="tag">07 / Economy · Financial supervision</p>
+        <h2>RBI issues guidance on managing risk from financial models</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Alongside its banking announcements, the RBI issued 2026 guidance on model risk management. A model can influence credit or risk decisions even when its assumptions no longer fit current conditions. The supervisory question is how banks recognise that gap, test the output and assign responsibility for decisions.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The RBI published regulatory principles for model risk management on 3 December.</dd>
+          <dt>Why it matters</dt><dd>A common modelling error can affect large numbers of borrowers or financial positions at once.</dd>
+          <dt>India's stance</dt><dd>Indian lenders using automated assessments need ways to detect errors across customer groups.</dd>
+          <dt>Competing viewpoints</dt><dd>Models can make decisions consistent. Experienced review is valuable when data or circumstances change.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Give an example of how a lender could notice that a model needs revalidation.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Model risk</span> <span class="chip">Validation</span> <span class="chip">Bank supervision</span></p>
+        <p class="source">Source: <a href="https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64113">RBI, 3 Dec</a>.</p>
+      </article>
+      <article id="importer-hedging">
+        <p class="tag">08 / Economy · Small business</p>
+        <h2>RBI eases foreign-exchange reserve requirement affecting small importers</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The RBI exempted micro and small enterprises from a foreign-exchange risk requirement affecting importer hedging. Banks had raised practical concerns about applying a transaction threshold across dealers. For small importers, a forward contract can reduce uncertainty about the rupee cost of a dollar payment due later.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The exemption narrowed the reach of the reserve requirement introduced in October.</dd>
+          <dt>Why it matters</dt><dd>Compliance costs can make protection against currency swings harder for small firms to obtain.</dd>
+          <dt>India's stance</dt><dd>Indian firms importing inputs may have little bargaining power to pass a sudden currency loss to customers.</dd>
+          <dt>Competing viewpoints</dt><dd>Targeted relief can preserve hedging access. Regulators still need visibility into concentrated currency exposures.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Use a small manufacturer’s future dollar invoice to explain a hedge.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">MSMEs</span> <span class="chip">Currency hedging</span> <span class="chip">Forward contracts</span></p>
+        <p class="source">Source: <a href="https://www.financialexpress.com/business/banking-finance-rbi-eases-forex-risk-requirement-norms-4400858/">Financial Express, 3 Dec</a>.</p>
+      </article>
+      <article id="cyber-resilience">
+        <p class="tag">09 / Technology · Public infrastructure</p>
+        <h2>German security agency warns AI advances may shorten encryption transition timelines</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Germany’s federal information-security agency highlighted the possibility that AI research could accelerate progress against some encryption assumptions. The warning concerned planning for future risks. It did not report that widely used encrypted services had been broken, a distinction that matters for organisations deciding how urgently to replace systems.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The agency’s assessment prompted advice to review dependencies and follow technical standards.</dd>
+          <dt>Why it matters</dt><dd>Changing cryptography across long-lived systems can take years.</dd>
+          <dt>India's stance</dt><dd>Indian banks and public agencies also need to know which services depend on which standards.</dd>
+          <dt>Competing viewpoints</dt><dd>Planning early reduces rushed migrations, while replacing systems prematurely can introduce reliability problems.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Explain why an inventory helps even when researchers have demonstrated no practical break.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Encryption</span> <span class="chip">Standards</span> <span class="chip">Resilience</span></p>
+        <p class="source">Source: <a href="https://www.financialexpress.com/world-news/germany-flags-ai-driven-risks-to-encryption-what-it-means-and-what-next-for-businesses/4400733/">Financial Express, 3 Dec</a>.</p>
+      </article>
+      <article id="capital-markets">
+        <p class="tag">10 / Business · Finance</p>
+        <h2>InCred prospectus sets out plan for December IPO</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> A prospectus reported by Reuters set 9 December as the planned opening of InCred Holdings’ initial public offering. The proposal included ₹750 crore of newly issued shares. Publishing terms gives potential investors information to assess, while the funds actually raised depend on the offering going ahead.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The proposed offer timetable and fresh-issue amount became public.</dd>
+          <dt>Why it matters</dt><dd>New shares can bring money into the issuing company, unlike a sale by existing holders.</dd>
+          <dt>India's stance</dt><dd>India’s capital market finances lenders as well as industrial companies, creating a link between equity and credit supply.</dd>
+          <dt>Competing viewpoints</dt><dd>New capital can support expansion, but investors must examine underwriting quality and the proposed use of proceeds.</dd>
+        </dl>
+        <p class="cue"><strong>SSB cue:</strong> Distinguish a fresh issue from an offer for sale.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">IPO</span> <span class="chip">Fresh equity</span> <span class="chip">Prospectus</span></p>
+        <p class="source">Source: <a href="https://www.reuters.com/legal/transactional/kkr-backed-incred-holdings-launch-india-ipo-december-9-2026-12-03/">Reuters, 3 Dec</a>.</p>
+      </article>
+    </section>
+
+    <section class="revision" aria-labelledby="revision-title">
+      <h2 id="revision-title">60-second revision: three useful connections</h2>
+      <ol>
+        <li><strong>Access and oversight:</strong> Bank licensing and disability access both turn on how institutions serve people after a formal decision is made.</li>
+        <li><strong>Stages of agreement:</strong> The BEML contract creates procurement obligations, while the US trade talks ended with an official readout and no announced pact.</li>
+        <li><strong>Compared with 2 December:</strong> The Rajya Sabha moved from debate to approval of the electoral package, completing its parliamentary passage.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Prepared for SSB Group Discussion, Lecturette and Personal Interview on 3 December 2026. Summaries and viewpoints are original study notes, not reproductions of linked reporting. Follow source updates before quoting figures; political accusations and sabotage attributions remain attributed claims.</div>
+  </footer>
+</body>
+</html>

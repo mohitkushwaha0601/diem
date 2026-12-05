@@ -1,311 +1,54 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Daily News Archive</title>
-  <script src="./assets/theme.js"></script>
-  <style>
-    :root {
-      --bg: #f4efe8;
-      --paper: #fffdf9;
-      --ink: #1a2a35;
-      --muted: #5a6973;
-      --navy: #153c5b;
-      --saffron: #c76b2c;
-      --green: #28624d;
-      --line: #d8d0c1;
-      --item: #f5f8f7;
-      --link: #0f5771;
-      --header-bg: #153c5b;
-    }
-    :root[data-theme="dark"] {
-      --bg: #12181d;
-      --paper: #1a2229;
-      --ink: #e4e9ec;
-      --muted: #9aa8b2;
-      --navy: #153c5b;
-      --green: #5fb594;
-      --line: #2c3a44;
-      --item: #212c34;
-      --link: #7cc4de;
-      --header-bg: #0e2a40;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      font-size: clamp(15px, 2.1vw, 17px);
-    }
-    header {
-      background: var(--header-bg);
-      color: #fff;
-      border-bottom: 6px solid var(--saffron);
-      padding: 32px 20px 28px;
-    }
-    .theme-toggle {
-      float: right;
-      background: transparent;
-      color: #fff;
-      border: 1px solid rgba(255, 255, 255, 0.5);
-      border-radius: 6px;
-      padding: 6px 12px;
-      font: 700 12px/1 Arial, sans-serif;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      cursor: pointer;
-    }
-    .theme-toggle:hover { background: rgba(255, 255, 255, 0.12); }
-    .wrap {
-      max-width: 980px;
-      width: min(100% - 24px, 980px);
-      margin: 0 auto;
-    }
-    .eyebrow {
-      margin: 0 0 8px;
-      color: #f7d7b7;
-      font: 700 12px/1.2 Arial, sans-serif;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-    h1 {
-      margin: 0;
-      font-size: clamp(2rem, 7vw, 4rem);
-      line-height: 1.08;
-    }
-    .subtitle {
-      margin: 14px 0 0;
-      max-width: 700px;
-      color: #e7edf0;
-      font-size: 1.02rem;
-    }
-    main {
-      padding: 20px 0 48px;
-    }
-    .card {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-left: 5px solid var(--green);
-      box-shadow: 0 2px 0 rgba(21, 60, 91, 0.06);
-      padding: 18px 16px;
-    }
-    .card h2 {
-      margin-top: 0;
-      font-size: clamp(1.35rem, 4vw, 1.6rem);
-    }
-    ul {
-      list-style: none;
-      padding: 0;
-      margin: 16px 0 0;
-      display: grid;
-      gap: 12px;
-    }
-    li {
-      background: var(--item);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 14px 16px;
-    }
-    a {
-      color: var(--link);
-      text-decoration: none;
-      font-weight: 700;
-    }
-    a:hover { text-decoration: underline; }
-    .meta {
-      display: inline-block;
-      margin-right: 8px;
-      font: 700 11px/1 Arial, sans-serif;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--green);
-    }
-    .updated {
-      margin: 6px 0 18px;
-      color: var(--green);
-      font: 700 12px/1.4 Arial, sans-serif;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 18px 0 26px;
-      color: var(--muted);
-      font: 13px/1.5 Arial, sans-serif;
-    }
-    @media (min-width: 640px) {
-      header {
-        padding: 42px 20px 30px;
-      }
-      .card {
-        padding: 24px;
-      }
-      ul {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
-      <p class="eyebrow">Current Affairs Archive</p>
-      <h1>Daily News Briefs</h1>
-      <p class="subtitle">A simple index to access daily SSB-oriented current affairs pages hosted via GitHub Pages.</p>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section class="card">
-      <h2>Browse by date</h2>
-      <p class="updated">Last updated on 26 October 2026</p>
-      <ul>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/26october2026.html">26 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/25october2026.html">25 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/24october2026.html">24 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/23october2026.html">23 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/22october2026.html">22 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/21october2026.html">21 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/20october2026.html">20 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/19october2026.html">19 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/18october2026.html">18 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/17october2026.html">17 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/16october2026.html">16 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/15october2026.html">15 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/14october2026.html">14 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/13october2026.html">13 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/12october2026.html">12 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/11october2026.html">11 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/10october2026.html">10 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/09october2026.html">9 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/08october2026.html">8 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/07october2026.html">7 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/06october2026.html">6 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/05october2026.html">5 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/04october2026.html">4 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/03october2026.html">3 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/02october2026.html">2 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/1october2026.html">1 October 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/30september2026.html">30 September 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/29september2026.html">29 September 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/28september2026.html">28 September 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/27september2026.html">27 September 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/26september2026.html">26 September 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/25september2026.html">25 September 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/24september2026.html">24 September 2026</a>
-        </li>
-        <li>
-          <span class="meta">Date</span>
-          <a href="./Dates/23september2026.html">23 September 2026</a>
-        </li>
-      </ul>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">Add more dated pages in the Dates folder and link them here for a complete archive.</div>
-  </footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diem | Daily news archive</title><link rel="stylesheet" href="./assets/archive.css">
+<script src="./assets/theme.js"></script><script defer src="./assets/archive.js"></script></head><body>
+<header><a class="brand" href="./" aria-label="Diem homepage">Diem</a><nav><a href="#archive">Edition archive ↓</a><button id="theme-toggle" type="button">Theme</button></nav></header>
+<main>
+<section class="front" aria-labelledby="lead"><div class="dateplate"><small>Latest edition</small><strong>5</strong><span>December 2026</span></div>
+<div class="lead"><small>Current affairs brief</small><h1 id="lead"><a href="./Dates/05december2026.html#state-ratification">At least 13 states prepare to consider constitutional amendment on representation</a></h1><a class="read" href="./Dates/05december2026.html">Read the edition →</a></div></section>
+<section id="archive"><div class="archive-head"><h2>Edition archive</h2><label hidden id="search-label">Search editions<input type="search" id="query" placeholder="Date or headline"></label></div><p id="status" role="status"></p>
+<section class="month"><h3>December 2026</h3><ul>
+<li data-search="5 December 2026 2026-12-05 At least 13 states prepare to consider constitutional amendment on representation US confirms pilot rescued after F-16 crash near Strait of Hormuz Finance minister says India remains on track for fiscal targets after rate rise Gagan Narang succeeds P. T. Usha as Indian Olympic Association president China reports 26 deaths after truck fire in Fujian road tunnel Indian and British finance ministers discuss bulk Scotch dispute Kyiv says it is still awaiting an invitation to Miami G20 summit Women accounted for 31 of 167 speakers in Parliament’s reform debate World Soil Day puts soil compaction and food security in focus Inter Kashi holds league leader Mohun Bagan to a 2–2 draw"><a href="./Dates/05december2026.html"><time datetime="2026-12-05">5 December 2026</time><span>At least 13 states prepare to consider constitutional amendment on representation</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="4 December 2026 2026-12-04 RBI raises repo rate by half a percentage point to 6% Supreme Court dismisses challenge to Dharavi redevelopment award Navy holds first Navy Day Ceremonial Divisions at Nausena Bhawan FAO food price index falls in November as maize and sugar ease US payrolls edge down by 6,000 in November Bulk Scotch classification becomes test of India–UK trade pact Bank shares lift Indian indices while bonds fall after policy surprise RBI seeks comments on draft rules for bonds issued by banks RBI publishes forward-looking survey results alongside rate decision RBI releases results of three-day variable-rate repo auction"><a href="./Dates/04december2026.html"><time datetime="2026-12-04">4 December 2026</time><span>RBI raises repo rate by half a percentage point to 6%</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="3 December 2026 2026-12-03 Rajya Sabha approval clears parliamentary hurdle for electoral overhaul India reports progress in talks with US trade negotiators Ministry signs ₹767 crore Army equipment contract with BEML President honours individuals and institutions working on disability inclusion India’s services PMI reaches a five-month high RBI issues amended pathway for small finance banks seeking universal licences RBI issues guidance on managing risk from financial models RBI eases foreign-exchange reserve requirement affecting small importers German security agency warns AI advances may shorten encryption transition timelines InCred prospectus sets out plan for December IPO"><a href="./Dates/03december2026.html"><time datetime="2026-12-03">3 December 2026</time><span>Rajya Sabha approval clears parliamentary hurdle for electoral overhaul</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="2 December 2026 2026-12-02 Jagannath Nayak takes charge as DRDO chairman Representation debate reaches Rajya Sabha after lower-house vote India weighs verification of court orders used to block websites Sheikh Hasina says a December return to Bangladesh remains possible IndiaAI and National Cancer Grid invite clinically validated cancer-care pilots Jio and Accenture announce a $480 million enterprise AI venture WhatsApp challenges practical effects of India’s SIM-linking requirement Coal ministry reports dispatch growth outpacing production in November Rupee weakens further as oil demand and equity outflows coincide K. VijayRaghavan takes international role at Britain’s Royal Society"><a href="./Dates/02december2026.html"><time datetime="2026-12-02">2 December 2026</time><span>Jagannath Nayak takes charge as DRDO chairman</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="1 December 2026 2026-12-01 Lok Sabha backs expansion of legislatures and redrawing of seats India’s quarterly current account deficit reaches $19.2 billion Dry monsoon leaves India facing pressure on winter sowing India weighs extending permission to use imported solar cells Rupee closes at 92.50 as oil companies return partly to the dollar market India’s manufacturing PMI rises to 55.7 in November November gross GST receipts reach ₹2.17 lakh crore Tata Steel revises proposed APL Apollo transaction after investor objections WHO puts access to HIV services at the centre of World AIDS Day Life certificate drive reports 14.06 lakh digital certificates for older pensioners"><a href="./Dates/01december2026.html"><time datetime="2026-12-01">1 December 2026</time><span>Lok Sabha backs expansion of legislatures and redrawing of seats</span><b aria-hidden="true">↗</b></a></li>
+</ul></section>
+<section class="month"><h3>October 2026</h3><ul>
+<li data-search="26 October 2026 2026-10-26T00:00:00 Defence Acquisition Council clears proposals worth about ₹2.12 lakh crore, with 82 per cent earmarked for Indian industry Saudi, Pakistani and Turkish officials reach Tehran to avert renewed war as Trump says it is &quot;decision time&quot; on a deal or &quot;finishing it off&quot; Cyclone Arnab intensifies over the Bay of Bengal; Centre puts four states and Puducherry on alert ahead of a landfall on 28 October Supreme Court tells Maharashtra&#x27;s deleted voters &quot;Nobody will be prosecuted&quot; for filing Form 6, as the CEC row and the 1 November rally continue Crude above $116, rupee near 95 and Nifty near multi-month lows keep the RBI&#x27;s tightening cycle in focus Om Birla inaugurates the 12th BRICS Parliamentary Forum in Delhi; PM Modi meets visiting parliamentarians Israel votes on 27 October in a tight race between Netanyahu and ex-army chief Gadi Eisenkot, the first election since 7 October 2023 Ukraine seeks to bring forward Abu Dhabi talks as the Kremlin says it is ready after 4 November and Starshield speeds are restored Lula wins a historic fourth term in Brazil&#x27;s runoff as Bolsonaro rejects the result; PM Modi congratulates him Twenty-one news publishers challenge the Digital Personal Data Protection Act in the Supreme Court, citing press freedom Centre amends motor vehicle rules to recognise E100 ethanol fuel for flex-fuel vehicles BJP stages nationwide protests over Congress chief Kharge&#x27;s &quot;Modi ka baap bhi jayega&quot; remark; Congress alleges a counter-insult"><a href="./Dates/26october2026.html"><time datetime="2026-10-26">26 October 2026</time><span>Defence Acquisition Council clears proposals worth about ₹2.12 lakh crore, with 82 per cent earmarked for Indian industry</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="25 October 2026 2026-10-25T00:00:00 Trump says &quot;no strike today&quot; and weighs &quot;a deal or finishing them off&quot; as Qatari mediators reach Tehran Houthi missile and drone attacks on Saudi Arabia continue; India again tells its nationals to follow local rules and not film interceptions On its 94th anniversary the IAF stages &#x27;Wings Over Ganges&#x27; in Varanasi; its chief says theaterisation must not permanently split fighter assets PM inaugurates RBI&#x27;s ₹169 crore data centre and cybersecurity training institute near Bhubaneswar, warning that economies are now targets in war Ex-SC judge Sanjay Kishan Kaul&#x27;s memoir alleges ex-CJI Chandrachud was &quot;too deferential&quot; to the government on judicial appointments Iran&#x27;s parliament speaker Ghalibaf skips the BRICS Parliamentary Forum in New Delhi, citing &quot;unforeseen circumstances&quot; Jaishankar says the UN must &quot;show leadership, not be a spectator&quot;; at the UNGA an Indian diplomat calls Pakistan&#x27;s army the &quot;real rulers&quot; Bay of Bengal deep depression set to become a very severe cyclonic storm; Andhra Pradesh and Odisha prepare for landfall on 28 October Two days before Israel&#x27;s 27 October election, Trump endorses Netanyahu and says the two countries must &quot;finish the job&quot; on Iran Russia and Ukraine agree a local humanitarian ceasefire in occupied Oleshky from 27 October, brokered via Melania Trump; peace talks planned for next month Kim Jong Un visits China for the first time in a year, crossing a newly opened Yalu bridge, a month before the APEC summit NCERT releases a 20-hour AI and computational-thinking module for classes 9 to 12, with deepfake detection and data privacy Vani Kapoor ends second at the Hero Women&#x27;s Indian Open, her best Ladies European Tour finish; Harmanpreet and Deepti hit hundreds against Zimbabwe"><a href="./Dates/25october2026.html"><time datetime="2026-10-25">25 October 2026</time><span>Trump says &quot;no strike today&quot; and weighs &quot;a deal or finishing them off&quot; as Qatari mediators reach Tehran</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="24 October 2026 2026-10-24T00:00:00 Trump hints at a fresh strike on Iran; Tehran says it has plans to hit Gulf undersea internet cables if war resumes On ITBP Raising Day, the PM and Home Minister salute the force while the MEA repeats that border peace is essential to ties with China INDIA bloc announces a symbolic &#x27;public impeachment&#x27; of CEC Gyanesh Kumar on 30 October, followed by a 1 November rally Delhi HC upholds a peace-bond notice against AISA&#x27;s Neha Bora, who refuses to sign; Supreme Court-appointed panel to hear pellet-gun complaints on 29–30 October Israel presses a major West Bank operation in Hebron after two soldiers are killed, displacing hundreds of Palestinian families days before its election Jaishankar meets Aliyev in Baku, the first Indian foreign-minister visit in eight years, as India and Azerbaijan try to reset ties Nepal&#x27;s finance minister says &quot;the era of anti-India nationalism is over&quot; and signals PM Balendra Shah may visit India by year-end Gangsters Himanshu Bhau and Neeraj Faridpuria detained in the US; India begins deportation process as the Tiger Shroff firing case widens India ends the Asian Para Games with a record 114 medals and a fourth-place finish"><a href="./Dates/24october2026.html"><time datetime="2026-10-24">24 October 2026</time><span>Trump hints at a fresh strike on Iran; Tehran says it has plans to hit Gulf undersea internet cables if war resumes</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="23 October 2026 2026-10-23T00:00:00 ITBP chief says face-offs with Chinese troops are under way at several points in Arunachal; Congress alleges silence Rajnath Singh releases the Land Warfare Doctrine and urges a 20–30-year strategic vision for the Army Iran claims seven tankers were hit in Hormuz; Trump calls the claims fake as global emergency oil stocks run at multi-decade lows Anti-SIR coalition marches towards the Election Commission as the Centre extends 273 paramilitary companies in Delhi till 31 October RTI reply shows the Cabinet Secretariat declined to act on two Election Commissioners&#x27; complaint about a senior EC officer Jio Platforms&#x27; IPO closes over 22 times subscribed with a record number of applications Sensex falls for a fourth straight session as crude stays high; BPCL&#x27;s quarterly profit drops 21.5 per cent Kremlin says the next Russia–Ukraine–US round is planned for the first half of November in Abu Dhabi Modi says some are &quot;dreaming of disorder&quot; and urges society to unite against &quot;divisive forces&quot; A magnitude 7.0 earthquake in northern Tibet kills at least 16 India crosses 100 medals on day five, with a world record in the men&#x27;s 400m T44"><a href="./Dates/23october2026.html"><time datetime="2026-10-23">23 October 2026</time><span>ITBP chief says face-offs with Chinese troops are under way at several points in Arunachal; Congress alleges silence</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="22 October 2026 2026-10-22T00:00:00 Modi and Tusk set a target of doubling India–Poland trade by 2030 and propose a defence industry dialogue An Indian national dies in a Houthi-attributed attack on Dammam airport as the US orders some diplomats out of Saudi Arabia Kuwaiti tanker with 21 Indian seafarers is hit by an unknown projectile in the Strait of Hormuz; all are safe Kremlin says China is preparing a possible Putin–Trump–Xi meeting at the APEC summit in Shenzhen on 18–19 November Sensex and Nifty fall for a third session as crude trades above $110 CJP leaders are released by a court on 21 October, then summoned by Delhi Police Crime Branch Ebola reaches Nigeria and the WHO calls the outbreak &quot;complex&quot; France bans some protests and Macron blames the &quot;seditious&quot; far left; India urges nationals to stay vigilant Jio Platforms&#x27; ₹30,213 crore IPO is subscribed 5.57 times by the end of day two Core-sector output grows 7.9% in September, the fastest in the new series Army Commanders&#x27; Conference begins in Delhi, with a new Land Warfare Doctrine due for release IAF&#x27;s &quot;Wings Over Ganges&quot; display over Varanasi marks its 94th anniversary India slips to sixth at the Asian Para Games with about 80 medals after day four"><a href="./Dates/22october2026.html"><time datetime="2026-10-22">22 October 2026</time><span>Modi and Tusk set a target of doubling India–Poland trade by 2030 and propose a defence industry dialogue</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="21 October 2026 2026-10-21T00:00:00 Rubio sees an India–US trade deal in &quot;weeks, not months&quot;, urges more Venezuelan crude and heads to Jamnagar UN experts urge India to end &quot;excessive force&quot; against protesters; the Election Commission says roll deletions remove ineligible voters US and Israel reportedly draw up plans for renewed strikes on Iran after the 3 November US midterms Putin tells Witkoff he will &quot;in principle&quot; resume US–Russia–Ukraine talks after 10 November Amit Shah tells police forces to make India drug-free by 31 December 2029 CBI registers FIR and takes over the probe into the killing of Punjab anti-drug activist Parvinder Singh Jhota Jio Platforms&#x27; IPO opens: fully subscribed within about 100 minutes and 3.16 times on day one IAF holds industry outreach on unmanned and autonomous systems with about 100 drone-industry representatives Italy sends 500 soldiers to Milan and toughens protest laws as France plans military support for Saturday&#x27;s protests UNEP: warming will exceed 1.5°C; emissions must fall 18% by 2030 and 45% by 2035 to limit the overshoot India reaches 62 medals and fifth place after day three of the Asian Para Games"><a href="./Dates/21october2026.html"><time datetime="2026-10-21">21 October 2026</time><span>Rubio sees an India–US trade deal in &quot;weeks, not months&quot;, urges more Venezuelan crude and heads to Jamnagar</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="20 October 2026 2026-10-20T00:00:00 India–New Zealand free trade agreement enters into force on 20 October Rubio and Jaishankar hold talks in Mumbai as Rubio says a trade deal is &quot;very, very close&quot; UAE foreign minister in Mumbai as India, the US and the UAE hold trilateral talks on West Asia Modi names &quot;enemies of the country&quot; at a Delhi event as UN experts seek a probe into India&#x27;s protest crackdown India adds 24 medals on day two of the Asian Para Games and moves to sixth place Jio Platforms&#x27; anchor round raises ₹8,110 crore ahead of its public IPO Macron refuses interior minister&#x27;s resignation as curfews are imposed, and the budget vote is postponed Albania&#x27;s student-led protests enter their eighth day, according to a TRT World social post Trump is open to a denuclearisation meeting with Putin and Xi as Zelenskyy is in Oslo Kenya confirms a ninth Ebola case as Nigeria reports its first, and the WHO warns the outbreak is far from over"><a href="./Dates/20october2026.html"><time datetime="2026-10-20">20 October 2026</time><span>India–New Zealand free trade agreement enters into force on 20 October</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="19 October 2026 2026-10-19T00:00:00 Two men shot dead and two injured as suspected militants fire on firewood collectors in Manipur&#x27;s Imphal East district India wins four golds and 11 medals on the opening day of the Asian Para Games in Aichi-Nagoya Sensex falls 876 points to 73,852.90 and the Nifty closes at 22,888.95 on 19 October Putin floats a trilateral summit with Trump and Xi on Ukraine, and Kyiv opposes the idea Iran&#x27;s parliament approves a new defence minister, and the presidency confirms the appointment on 19 October Netanyahu calls India a key partner and warns that a future US president could turn hostile to Israel China Merchants Port withdraws from a $392 million Colombo port logistics hub, and Sri Lanka says the project continues France&#x27;s protests draw about 550,000 people as the government prepares a budget vote on Tuesday Albania&#x27;s Supreme Court is partly burned during protests, and Prime Minister Rama refuses to resign Kenya confirms its eighth Ebola case as the regional outbreak widens"><a href="./Dates/19october2026.html"><time datetime="2026-10-19">19 October 2026</time><span>Two men shot dead and two injured as suspected militants fire on firewood collectors in Manipur&#x27;s Imphal East district</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="18 October 2026 2026-10-18T00:00:00 Iran says two crude tankers hit mines in the Strait of Hormuz, and the IRGC calls ships that switch off navigation systems &quot;hostile&quot; Egypt pledges &quot;all necessary and possible support&quot; to Saudi Arabia as Houthi attacks reach Riyadh&#x27;s airport and Aramco Trump&#x27;s executive order waives the new Graham sanctions law on Russia days before its penalties were due; Zelenskyy says it rewards Putin Rubio skips New Delhi for Mumbai and Jamnagar, and the opposition says India&#x27;s foreign minister was &quot;summoned&quot; Rubio says Ukraine does not have Starshield access for deep strikes into Russia, with the request &quot;under discussion&quot; Taiwan drives away 16 Chinese coastguard, research and fishing vessels in what it calls &quot;hybrid warfare&quot; Macron calls France&#x27;s nationwide rioting &quot;anger and shame&quot; as nearly 2,400 are arrested and school protests merge with cost-of-living anger Settlers attack a delegation of European diplomats in the West Bank, and the EU demands accountability Trump gives Netanyahu a &quot;Complete and Total Endorsement&quot; nine days before Israel&#x27;s 27 October election Kolkata Durga Puja stampede toll rises to 19 as seven are arrested and a sitting High Court judge is to probe the incident"><a href="./Dates/18october2026.html"><time datetime="2026-10-18">18 October 2026</time><span>Iran says two crude tankers hit mines in the Strait of Hormuz, and the IRGC calls ships that switch off navigation systems &quot;hostile&quot;</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="17 October 2026 2026-10-17T00:00:00 Trump waives the new Graham sanctions law on Russia just before its 18 October deadline; Kyiv and US Democrats object, Moscow calls it &quot;historic&quot; Russia hits Ukraine&#x27;s power grid again while Putin calls a 660 km &quot;security zone&quot; inside Ukrainian territory non-negotiable Nearly half the delegates walk out of the IMF&#x27;s main policy committee when Russia&#x27;s finance minister speaks; the chair&#x27;s statement is still agreed by all The US and Iran both claim control of the Strait of Hormuz as ship attacks rise to their highest weekly count in a month; Brent touches $110 UAE and Saudi Arabia strike a deal on Yemen&#x27;s south as Houthi missiles hit Aden; Iran denies a role and offers to mediate Rubio&#x27;s India visit begins with Mumbai and Jamnagar on the itinerary, not Delhi; Goyal says the first tranche of the US trade deal is finalised Rubio opens the C5+1 meeting in Samarkand with a business-led, transactional pitch to Central Asia Court frees CJP founder Abhijeet Dipke on a ₹50,000 peace bond after the Friday march was blocked; protests over the electoral roll revision continue At least 17 killed in a crush at a Durga Puja pandal in Kolkata&#x27;s Chorbagan area when rain sent crowds rushing for shelter Rain washes out the fifth T20I in Bengaluru, leaving India and West Indies tied 2-2"><a href="./Dates/17october2026.html"><time datetime="2026-10-17">17 October 2026</time><span>Trump waives the new Graham sanctions law on Russia just before its 18 October deadline; Kyiv and US Democrats object, Moscow calls it &quot;historic&quot;</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="16 October 2026 2026-10-16T00:00:00 Navy commissions INS Samarthak at Karwar, the first indigenous multi-purpose vessel and the first major warship built by a private yard Delhi Police detain CJP founder Abhijeet Dipke and AISA president Neha Bora as the &quot;Lehra Do Tiranga&quot; march to Connaught Place is blocked Saudi Arabia says Iran is encouraging the Houthi attacks and breaching the 2023 Beijing agreement; the UN Security Council condemns the strikes on Riyadh airport India tells the UN Security Council that attacks on shipping are &quot;legally and morally indefensible&quot; and stands &quot;in complete solidarity&quot; with Saudi Arabia after an Indian is killed in Riyadh MEA confirms Jaishankar-Rubio talks in Mumbai on 20 October and a UAE foreign minister visit on 19-20 October; it rejects Congress&#x27;s claim that Jaishankar was &quot;summoned&quot; MEA calls the alleged plot to shoot worshippers at a Hindu temple in Illinois &quot;a matter of deep concern&quot; and urges the US to protect Indians Zelensky asks EU leaders for €70 billion and more Patriots as Trump calls Ukraine&#x27;s refinery strikes &quot;a disgrace&quot; Sitharaman says China&#x27;s non-tariff barriers are the biggest hurdle to Indian exports and asks for a review of the ASEAN trade pact Nifty IT records its best week in about 18 years as Q2 results and a global AI sell-off pull investors back; Sensex ends at 74,729 ISRO completes Crew Module-Service Module separation tests for Gaganyaan ahead of the first uncrewed G1 mission BJP stands by Dushyant Gautam&#x27;s Sikkim Governor appointment while privately fearing the Ankita Bhandari row"><a href="./Dates/16october2026.html"><time datetime="2026-10-16">16 October 2026</time><span>Navy commissions INS Samarthak at Karwar, the first indigenous multi-purpose vessel and the first major warship built by a private yard</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="15 October 2026 2026-10-15T00:00:00 Supreme Court issues notice on Jantar Mantar&#x27;s denotification, orders protest CCTV preserved and seeks replies from Rahul Gandhi and other opposition leaders over the 12 October march Saudi coalition says it stopped a missile aimed at Medina as Riyadh&#x27;s main airport stays shut through 17 October; the Houthis deny the Medina attack Rajnath Singh at the Times Network National Defence Conclave: peace &quot;should never be mistaken for weakness&quot;; a future Pakistan-origin terror attack will invite a stronger response Defence Ministry signs ₹4,106 crore contracts for the IAF&#x27;s GSAT-7C communication satellite and Navy&#x27;s Varunastra heavyweight torpedoes Ladakh leaders back Delhi after China rejects India&#x27;s names for 28 features; Beijing says it &quot;never recognised&quot; the Union Territory Goyal says the first tranche of the India-US trade deal is &quot;finalised&quot;; Secretary of State Rubio to visit Mumbai and Jamnagar from 17 October Musk says Starshield speed limits are set by the US military and &quot;ultimately POTUS&quot;; Reuters sources say the order came from inside the White House Twenty-two US House members urge Trump to enforce the Graham sanctions law by 18 October and revoke the Russian diesel licence Container ship GFS Pride sinks near Hormuz as shipping attacks reach their highest monthly pace of the war; Iran claims it was carrying &quot;contraband&quot; Exports jump 23% in September but the trade deficit widens to $30.21 billion from August as RBI&#x27;s rupee curbs raise hedging costs Ankita Bhandari&#x27;s parents detained near India Gate while seeking a hold on Dushyant Gautam&#x27;s appointment as Sikkim Governor; Rahul Gandhi writes to the President Supreme Court rules Yes Bank&#x27;s 2020 write-off of ₹8,415 crore of AT1 bonds illegal, dismissing appeals by the bank, RBI and the Centre Indian Navy completes its first command of Combined Task Force 154 in Bahrain after an eight-month tenure US teen charged over alleged plan for a mass shooting at a Hindu temple near Chicago; police cite a white-supremacist manifesto Modi meets Asian Games medallists after India finishes fourth in Aichi-Nagoya with 85 medals, fewer than at Hangzhou"><a href="./Dates/15october2026.html"><time datetime="2026-10-15">15 October 2026</time><span>Supreme Court issues notice on Jantar Mantar&#x27;s denotification, orders protest CCTV preserved and seeks replies from Rahul Gandhi and other opposition leaders over the 12 October march</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="14 October 2026 2026-10-14T00:00:00 Two Cockroach Janta Party leaders go to Tihar for five days after entering the denotified Jantar Mantar; opposition calls it suppression Parliamentary panel picks satellite internet for scrutiny after Musk accuses &quot;powerful business interests&quot; of blocking Starlink BIMSTEC Home Ministers adopt the Delhi Declaration on terrorism, drugs, trafficking and illicit finance; Bangladesh sends an official, not its minister Rajnath Singh offers ASEAN co-production of patrol vessels, radars and air-defence systems at the first ASEAN-India Defence Think Tank Forum Strong growth, hot prices: wholesale inflation hits 11.39% as retail inflation reaches 5.54% and the IMF lifts India&#x27;s growth forecast NPCI defers the 0.4% UPI merchant fee until after Diwali, two days before it was due to start Houthi strikes reach Aramco&#x27;s Dhahran complex and Riyadh as Trump weighs joining Saudi attacks &quot;after the elections&quot; Kyiv says it got no warning of a Russian missile strike and that Starlink military terminals were restricted; Trump says the US is &quot;sharing intel&quot; Russian diesel deal draws European criticism; IEA warns of tight diesel into 2027 as the 18 October sanctions decision nears ICC names Shubman Gill and Shafali Verma Players of the Month; West Indies level the T20I series 2-2"><a href="./Dates/14october2026.html"><time datetime="2026-10-14">14 October 2026</time><span>Two Cockroach Janta Party leaders go to Tihar for five days after entering the denotified Jantar Mantar; opposition calls it suppression</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="13 October 2026 2026-10-13T00:00:00 Supreme Court defers the Delhi protest matter to 15 October; police tell the High Court that Jantar Mantar was denotified on Supreme Court directions Supreme Court issues notice on a plea against lifelong legal immunity for the CEC and Election Commissioners Jaishankar: border must be stable for China ties to normalise; every country must &quot;reset&quot; with the US; trade deal &quot;heading towards a landing point&quot; Modi and Carney speak as Canada&#x27;s foreign minister and a trade mission are in Delhi; both back an early trade pact India and the Czech Republic agree to expand defence industrial cooperation Trump accuses the Houthis of trying to drive up oil prices before US midterms as attacks on Saudi Arabia continue Twelve US senators urge Trump to rescind the Russian diesel deal days before an 18 October sanctions deadline"><a href="./Dates/13october2026.html"><time datetime="2026-10-13">13 October 2026</time><span>Supreme Court defers the Delhi protest matter to 15 October; police tell the High Court that Jantar Mantar was denotified on Supreme Court directions</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="12 October 2026 2026-10-12T00:00:00 INDIA bloc marches to the Supreme Court and files a petition against the Election Commission after the CJI declines a meeting Exercise Tarang Shakti 2026 is scheduled to close at Jodhpur, with US F-35As flying from an Indian base for the first time Navy commissions INS Mangrol, a Mahe-class anti-submarine shallow-water craft Pakistan imposes emergency in Khyber Pakhtunkhwa, effectively ending the PTI provincial government Houthi strikes on Saudi airports continue; Riyadh and Tehran hold talks while Washington weighs joining Saudi strikes Kyiv accuses Moscow of violating the &quot;energy ceasefire&quot;; the Kremlin says contacts continue but rejects a 60-day truce Rupee jumps about 1% after the RBI&#x27;s weekend package, including a dollar window for state oil companies India&#x27;s retail inflation rises to 5.54% in September, a 23-month high, on higher food prices"><a href="./Dates/12october2026.html"><time datetime="2026-10-12">12 October 2026</time><span>INDIA bloc marches to the Supreme Court and files a petition against the Election Commission after the CJI declines a meeting</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="11 October 2026 2026-10-11T00:00:00 Supreme Court&#x27;s unprecedented Sunday sitting orders a halt to &quot;illegal detention,&quot; restoration of Delhi&#x27;s transit and internet amid CJP protests Piyush Goyal says the India-US interim trade pact will be finalised &quot;keeping changed circumstances in mind&quot; Security forces kill a terrorist in Kishtwar&#x27;s Chatroo belt as &quot;Operation Trashi-I&quot; continues against Pakistan-linked JeM infiltrators Riyadh airport hit for a fourth time in a week; Trump says the US &quot;may&quot; join Saudi strikes on the Houthis Trump announces a Russia-Ukraine &quot;energy ceasefire&quot;; Russia strikes a Ukrainian power plant hours later"><a href="./Dates/11october2026.html"><time datetime="2026-10-11">11 October 2026</time><span>Supreme Court&#x27;s unprecedented Sunday sitting orders a halt to &quot;illegal detention,&quot; restoration of Delhi&#x27;s transit and internet amid CJP protests</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="10 October 2026 2026-10-10T00:00:00 Nationwide &quot;Cockroach&quot; protests demanding the CEC&#x27;s resignation trigger a Delhi lockdown and a Supreme Court intervention RBI raises the repo rate for the first time in nearly four years, lifts FY27 growth forecast to 7.1% Elon Musk&#x27;s &quot;is Ambani the real boss of India&quot; jab over Starlink turns into a crony-capitalism political row Rahul Gandhi meets Tamil Nadu CM Vijay in Chennai as the Congress-TVK alliance consolidates ahead of 2029 Indian Coast Guard conducts SAREX-2026, its 12th national maritime search-and-rescue exercise, off Odisha India&#x27;s rejection of the Pakistan-China Boundary Commission continues to shape the border-security debate Saudi Arabia, Pakistan and Turkiye trigger the Mecca Defence Pact for the first time, over Houthi attacks Trump&#x27;s US-Russia diesel deal to ease fuel prices draws sharp criticism from Zelenskyy Trump rules out resuming strikes on Iran before the US midterms, leaving a fragile status quo in place Navi Pillay, Indian-origin South African jurist, wins the 2026 Nobel Peace Prize"><a href="./Dates/10october2026.html"><time datetime="2026-10-10">10 October 2026</time><span>Nationwide &quot;Cockroach&quot; protests demanding the CEC&#x27;s resignation trigger a Delhi lockdown and a Supreme Court intervention</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="9 October 2026 2026-10-09T00:00:00 India moves ahead with the Javelin anti-tank missile deal with the United States DRDO transfers missile technology to Indian industry in a push to scale indigenous production Indigenous MPATGM continues to advance as India keeps pressure on domestic anti-tank options Tata Advanced Systems explores assembly and integration work for Javelin in India"><a href="./Dates/09october2026.html"><time datetime="2026-10-09">9 October 2026</time><span>India moves ahead with the Javelin anti-tank missile deal with the United States</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="8 October 2026 2026-10-08T00:00:00 DRDO hands over seven indigenous defence technologies to the armed forces MoD prioritises indigenous MPATGM over a planned Spike ATGM purchase AICTE launches a defence-technology minor to build a talent pipeline for DRDO and the armed forces DRDO identifies 108 defence systems and sub-systems for Indian industry to develop India clears additional arms proposals worth roughly $9 billion to expand military readiness India-US trade talks continue on tariff and market-access terms, but a full settlement remains elusive India’s U-19 team wins a record sixth World Cup title after a dominant final"><a href="./Dates/08october2026.html"><time datetime="2026-10-08">8 October 2026</time><span>DRDO hands over seven indigenous defence technologies to the armed forces</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="7 October 2026 2026-10-07T00:00:00 DRDO successfully tests a high-altitude surveillance balloon at 21 km in a key HAPS trial Government report warns geopolitical tensions, crude oil and El Niño raise India’s imported-inflation risk India-US trade talks are still narrowing on tariff and market-access details, but a full deal remains elusive Supreme Court hearing on ECI decision-making keeps pressure on electoral accountability CJP and Left parties prepare for a 10 October protest push, calling for a wider national movement Three years after October 7, Israel marks the anniversary amid election campaigning and a reckoning over the war PM highlights the shift in support for Indian athletes and the broader sports ecosystem Climate stress and extreme heat continue to raise risks for India’s food systems and rural resilience"><a href="./Dates/07october2026.html"><time datetime="2026-10-07">7 October 2026</time><span>DRDO successfully tests a high-altitude surveillance balloon at 21 km in a key HAPS trial</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="6 October 2026 2026-10-06T00:00:00 RBI keeps policy stance steady as inflation cools but growth and liquidity concerns persist India-US trade talks narrow to tariff and market-access details as both sides search for a deal without a broad concession package Supreme Court hearing on Election Commission decision-making keeps pressure on institutional accountability India and China keep a cautious de-escalation track along the Line of Actual Control amid continued patrolling review Quad partners deepen maritime coordination as shipping security and regional surveillance get sharper attention Food security policy stays active as government monitors buffer stocks and inflation while protecting vulnerable households Heat-risk and flood planning intensify as states push resilient urban infrastructure after another uneven monsoon cycle ISRO keeps pushing earth-observation and satellite-based forecasting as India tightens climate and disaster response tools India’s multi-sport medal push stays on track as youth performance and system depth become more visible Digital health and preventive screening expand as India tries to reduce disease burden through early intervention"><a href="./Dates/06october2026.html"><time datetime="2026-10-06">6 October 2026</time><span>RBI keeps policy stance steady as inflation cools but growth and liquidity concerns persist</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="5 October 2026 2026-10-05T00:00:00 RBI holds repo rate as inflation cools but growth and liquidity concerns keep policy hawkish India-US trade talks remain in a narrow technical phase as both sides pursue a deal without a broad concessions push Supreme Court keeps focus on institutional checks as petitioners challenge unilateral election-commission decisions India and China continue limited de-escalation along the Line of Actual Control as patrolling and military postures stay under review Quad and ASEAN partners push joint maritime readiness in the Indo-Pacific as shipping security gets sharper attention Government keeps food-security measures tight as inflation cools and buffer stocks remain under close review Heat-stress and flood risk put pressure on urban resilience as states push climate adaptation after another erratic monsoon cycle ISRO advances earth-observation and remote-sensing capability as satellite imagery becomes central to disaster planning and climate forecasting Indian athletes’ medal push remains central to the region’s sporting narrative as multi-sport events continue to shape national confidence India expands digital health and primary-care tools as data-driven screening becomes central to early intervention"><a href="./Dates/05october2026.html"><time datetime="2026-10-05">5 October 2026</time><span>RBI holds repo rate as inflation cools but growth and liquidity concerns keep policy hawkish</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="4 October 2026 2026-10-04T00:00:00 Supreme Court refuses to suspend CEC Gyanesh Kumar but notices the challenge to unilateral poll-panel decisions RBI MPC begins as markets price in a sharper rate stance amid inflation and growth trade-offs India-US trade talks appear to have reached a plateau, with New Delhi signalling that more concessions are difficult Six Assembly by-elections across four states sharpen the political stakes before the next full electoral cycle Karnataka’s special intensive revision has delivered millions of notices, raising fresh questions about roll accuracy and process India’s blue-economy push frames maritime expansion as both an economic and strategic necessity Nobel medicine prize spotlighted optogenetics, the brain-control technology that changed neuroscience Himachal High Court halts anti-hail gun operations in the apple belt over ecological and climate concerns India closes the Asian Games with a late gold rush but still finishes fourth overall in the medal table India’s football team looks to build on Brazil lessons as the side turns focus to consistency and structure"><a href="./Dates/04october2026.html"><time datetime="2026-10-04">4 October 2026</time><span>Supreme Court refuses to suspend CEC Gyanesh Kumar but notices the challenge to unilateral poll-panel decisions</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="3 October 2026 2026-10-03T00:00:00 Indian Navy set to induct 18 warships in 2026, marking a major force-expansion push DRDO-industry synergy expands as a key indigenous engine programme and licensing model move ahead RBI warns that cyber and technology failure could be the trigger for the next financial crisis Parliamentary committee reshuffle deepens political contest over control, accountability and committee power Child leprosy in India raises doubts over whether the 2027 elimination goal can still be met CAG findings expose weak execution of India’s green restoration mission, raising questions over climate programme delivery India pushes a more resilient trade strategy to counter tariffs and sanctions in a fragmented global market India’s cricket team claims Asian Games gold again as the country’s sporting system turns to results and depth PM Modi’s meeting with Haryana BJP MLAs signals continued effort to consolidate state-level political alignment"><a href="./Dates/03october2026.html"><time datetime="2026-10-03">3 October 2026</time><span>Indian Navy set to induct 18 warships in 2026, marking a major force-expansion push</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="2 October 2026 2026-10-02T00:00:00 India expands indigenous air-defence network as DRDO-led trials show layered interception capability RBI signals a cautious pause on rates as inflation cools but growth remains the central policy balancing act Parliament debates stronger digital safeguards as government and opposition clash over privacy, fraud and accountability India expands TB and screening programmes in a push to catch disease earlier and lower mortality India’s trade deficit narrows as exports remain more resilient than imports in a choppy global market India deepens maritime and supply-chain cooperation with Southeast Asia amid renewed Indo-Pacific strategic competition Global shipping and commodity volatility keep pressure on Indian import costs even as strategic stockpiles expand ISRO and domestic industry accelerate launch and space-security capabilities as India’s space strategy matures India’s climate adaptation push turns toward grid resilience and cooling infrastructure as extreme heat risk rises Indian sport enters a decisive phase as hockey, cricket and multi-sport units push for continental momentum"><a href="./Dates/02october2026.html"><time datetime="2026-10-02">2 October 2026</time><span>India expands indigenous air-defence network as DRDO-led trials show layered interception capability</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="1 October 2026 2026-10-01T00:00:00 Flydubai pilot Smit Machchhar hailed as hero after stopping a co-pilot’s alleged mid-air attack Voter-roll controversy deepens as Rahul Gandhi and Karnataka CM allege illegal deletions and manipulation New October rules tighten fuel, LPG and bank disclosures, raising cost and compliance pressure India crosses 60 medals at Asian Games 2026 as hockey and archery deliver decisive wins US troop withdrawal from Iraq and Iran’s warnings add to already fragile West Asian security dynamics Supreme Court seeks response after Mahua Moitra’s plea raises access and parliamentary obstruction claims"><a href="./Dates/1october2026.html"><time datetime="2026-10-01">1 October 2026</time><span>Flydubai pilot Smit Machchhar hailed as hero after stopping a co-pilot’s alleged mid-air attack</span><b aria-hidden="true">↗</b></a></li>
+</ul></section>
+<section class="month"><h3>September 2026</h3><ul>
+<li data-search="30 September 2026 2026-09-30T00:00:00 Congress escalates demand to remove Chief Election Commissioner over SIR allegations Supreme Court-linked task force flags severe distress among students, including self-harm risk Flood threat rises across Bihar and Uttar Pradesh after embankment breach and heavy rain surge Assam Rifles jawan killed in Arunachal ambush; search and counter-insurgency operations continue India’s Asian Games medal surge keeps building with golds in shooting and athletics SCO coordination meeting in Pakistan opens with India participating, despite regional friction"><a href="./Dates/30september2026.html"><time datetime="2026-09-30">30 September 2026</time><span>Congress escalates demand to remove Chief Election Commissioner over SIR allegations</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="29 September 2026 2026-09-29T00:00:00 India crosses 50-medal mark at Asian Games 2026 after double-gold day Jaishankar warns of a major food crisis in coming months Opposition pressure on the Election Commission hardens as INDIA bloc prepares fresh push RBI signals resilience, but inflation and rate-hike expectations stay elevated Tata Trusts move to restructure Tata Sons to avoid listing trigger India attends SCO coordinator meeting in Islamabad while keeping bilateral disputes separate Nepal floods and landslides keep claim of life and raise Indian border alerts West Asia volatility continues to raise oil and inflation risk for India IPO pipeline remains strong despite wider market volatility Supreme Court reserves verdict on front-of-pack warning labels"><a href="./Dates/29september2026.html"><time datetime="2026-09-29">29 September 2026</time><span>India crosses 50-medal mark at Asian Games 2026 after double-gold day</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="28 September 2026 2026-09-28T00:00:00 India, Kazakhstan begin KAZIND-2026 joint counter-terrorism exercise DRDO hands Paras Defence a ₹26.59 crore order to build a hyperspectral space payload Iran rejects US Hormuz roadmap as Khamenei vows to force US out of West Asia INDIA bloc to meet on 30 September to plan push for CEC Gyanesh Kumar&#x27;s removal RBI bulletin flags resilience amid West Asia volatility as markets price in an October rate hike Tata Trusts propose Tata Sons restructuring to sidestep mandatory stock listing Nepal floods and landslides kill at least 21 as India&#x27;s Bihar districts go on alert India&#x27;s Asian Games medal tally passes 45 as cricket team reaches semis without a ball bowled India attends first SCO National Coordinators&#x27; meeting hosted by Pakistan in Islamabad India&#x27;s IPO pipeline swells to ₹3.86 lakh crore, 3.5 times this year&#x27;s fundraising so far Supreme Court reserves verdict on mandatory front-of-pack warning labels for packaged food"><a href="./Dates/28september2026.html"><time datetime="2026-09-28">28 September 2026</time><span>India, Kazakhstan begin KAZIND-2026 joint counter-terrorism exercise</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="27 September 2026 2026-09-27T00:00:00 DRDO flight-tests indigenous laser-directed anti-drone system India, US and Japan hold trilateral anti-submarine drill in the Bay of Bengal RBI keeps repo rate unchanged as inflation cools and credit growth remains firm Ayushman Bharat expansion extends cover to additional vulnerable households New road corridor to remote Northeast districts opens emergency access for tribal communities India pushes for pronged climate finance formula at multilateral climate talks India women’s hockey team books World Cup berth after dramatic qualifiers Cabinet approves faster clearance framework for strategic industrial projects ISRO’s next-generation communication satellite achieves key in-orbit validation Judicial ethics debate deepens as transparency demands intensify"><a href="./Dates/27september2026.html"><time datetime="2026-09-27">27 September 2026</time><span>DRDO flight-tests indigenous laser-directed anti-drone system</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="26 September 2026 2026-09-26T00:00:00 India warns Pakistan at UNGA after Sharif&#x27;s &#x27;act of war&#x27; rhetoric ECI acts on voter roll concerns: eliminates in-person summons and orders audit United Naga Council temporarily lifts 107-day Manipur highway blockade CJI Surya Kant defends confidentiality of Collegium dissenting opinions Foundation laid for India&#x27;s first port-based e-methanol plant at Kandla Bharat Maritime Insurance Pool expands domestic coverage against global disruptions India introduces first LNG dual-fuel train to decarbonise freight corridors US-Iran standoff deepens as Trump rejects Strait of Hormuz compromise Railway line reaches Bastar&#x27;s Rowghat, breaching historic Left-Wing Extremism corridor India secures historic marathon silver and double kabaddi gold at Asian Games"><a href="./Dates/26september2026.html"><time datetime="2026-09-26">26 September 2026</time><span>India warns Pakistan at UNGA after Sharif&#x27;s &#x27;act of war&#x27; rhetoric</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="25 September 2026 2026-09-25T00:00:00 ICG Ship Shaunak sails for Perth in Quad-at-Sea observer mission AFMS concludes Operation Drishti mega eye surgery camp in Tangdhar CEA warns US Graham Act and trade barriers represent sustained coercion India and 17 nations reserve third-party rights in WTO dispute on EU CBAM US approves $24.3bn sale of 48 F-35 fighters to Saudi Arabia Washington summit outcome reveals G-2 optics without structural breakthroughs NDA allies seek ECI clarification as controversy over voter rolls intensifies J&amp;K Assembly witnesses turmoil as resolution for full statehood moved German students stage nationwide strikes against military conscription plans FBI breach leaks sensitive medical and biometric data of special agents India clinches track and field medals on Asian Games Day 6"><a href="./Dates/25september2026.html"><time datetime="2026-09-25">25 September 2026</time><span>ICG Ship Shaunak sails for Perth in Quad-at-Sea observer mission</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="24 September 2026 2026-09-24T00:00:00 Yudh Abhyas puts India-US interoperability on display Jaishankar and Rubio discuss US Russia/Iran sanctions law Trump welcomes Xi for high-stakes Washington talks Poland calls Starlink-linked station fire sabotage Board of Peace announces $2.45bn Gaza recovery plan Election Commission faces questions over voter rolls Coal projected to supply roughly half India&#x27;s power in 2035-36 NSE&#x27;s public listing puts market governance in focus India wins five medals on Asian Games Day 5"><a href="./Dates/24september2026.html"><time datetime="2026-09-24">24 September 2026</time><span>Yudh Abhyas puts India-US interoperability on display</span><b aria-hidden="true">↗</b></a></li>
+<li data-search="23 September 2026 2026-09-23T00:00:00 Nagpur hosts the 11th Ayurveda Day celebrations Flash PMI shows faster business activity in September LG and Samsung face Indian OLED-import tariff inquiry Ukraine and Finland announce joint drone-production agreement US and Iran test mediated talks over war and Hormuz US–China trade tensions frame planned Trump–Xi talks Mirabai Chanu wins Asian Games silver as India adds medals"><a href="./Dates/23september2026.html"><time datetime="2026-09-23">23 September 2026</time><span>Nagpur hosts the 11th Ayurveda Day celebrations</span><b aria-hidden="true">↗</b></a></li>
+</ul></section></section></main><footer>Diem · Personal daily news archive</footer></body></html>
