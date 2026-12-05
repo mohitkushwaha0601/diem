@@ -60,3 +60,4 @@ article dl > :nth-of-type(4n + 4) { --section-ink:#64436b; --section-paper:#f0e9
 article dl > dt, article dl > dd { background:var(--section-paper); border-inline-start:3px solid var(--section-ink); }
 article dl > dt { color:var(--section-ink); padding:10px 16px 2px; margin:10px 0 0; }
 article dl > dd { color:var(--ink); padding:0 16px 12px; margin:0; }
+@media print { article dl > dt { break-after:avoid; } article dl > dd { break-before:avoid; } }
