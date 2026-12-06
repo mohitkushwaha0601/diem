@@ -15,9 +15,10 @@ For each headline, research it with real sources (no fabrication, include workin
 10. Source(s) — real link(s), outlet + date
 
 Then:
-- Build today's brief page using `templates/daily-brief-template.html`, filling `{{DATE_LABEL}}`, `{{DATE_FULL}}`, `{{NAV_ITEMS}}`, `{{NEWS_ITEMS}}`, `{{REVISION_POINTS}}` (see `skills/daily-ssb-brief/SKILL.md` for the exact markup contract and file-naming rules if you can read it).
+- Build today's brief page using `templates/daily-brief-template.html`, filling `{{DATE_LABEL}}`, `{{WEEKDAY}}`, `{{STORY_COUNT}}`, `{{PREVIOUS_EDITION}}`, `{{NEXT_EDITION}}`, `{{NAV_ITEMS}}`, `{{NEWS_ITEMS}}`, `{{REVISION_POINTS}}` (see `skills/daily-ssb-brief/SKILL.md` for the exact markup contract and file-naming rules if you can read it).
 - Save it as `Dates/<dd><month-lowercase><yyyy>.html`.
-- Update `index.html`: refresh the "Last updated on <date>" line and add a new entry for this date (skip the new entry if it already exists).
+- Keep the template’s shared masthead and controls. The .mast-motto fallback is replaced on each load by assets/mottos.js. assets/theme.js creates the bottom-left theme switch and adjacent GitHub Star link, styled by assets/switch.css. Preserve their relative asset paths and the centered Archive link. Check that one motto, one switch and one Star link appear on the finished page.
+- Keep editions grouped by month, newest first. Follow an existing row: relative edition link, ISO date, visible date and lead headline, and data-search containing the date and headlines. Keep each edition URL unique. Update the homepage lead only when the latest indexed edition changes or its lead is edited.
 - Report the date generated, the list of headlines by category, the previous brief you compared against and what changed, and confirm the index.html update.
 
 Date: {{TODAY'S DATE, e.g. "24 September 2026"}}

@@ -524,10 +524,14 @@ The skill file is the authoritative contract for:
 Fill:
 
 - `{{DATE_LABEL}}`
-- `{{DATE_FULL}}`
+- `{{WEEKDAY}}`
+- `{{STORY_COUNT}}`
+- `{{PREVIOUS_EDITION}}` and `{{NEXT_EDITION}}`
 - `{{NAV_ITEMS}}`
 - `{{NEWS_ITEMS}}`
 - `{{REVISION_POINTS}}`
+
+Keep the template’s shared masthead and controls. The .mast-motto fallback is replaced on each load by assets/mottos.js. assets/theme.js creates the bottom-left theme switch and adjacent GitHub Star link, styled by assets/switch.css. Preserve their relative asset paths and the centered Archive link. Check that one motto, one switch and one Star link appear on the finished page.
 
 Do not modify the template structure unless the skill explicitly permits it.
 
@@ -551,20 +555,7 @@ Follow the exact naming convention specified by the skill file if it differs.
 
 # 12. Update index.html
 
-After creating the daily page:
-
-1. Open `index.html`.
-2. Update:
-
-`Last updated on <date>`
-
-to today's requested date.
-
-3. Add today's archive entry in the correct location/order.
-4. If today's entry already exists, **do not create a duplicate**.
-5. Preserve the existing styling and structure.
-6. Do not remove existing archive entries.
-7. Verify that the new archive link points to the correct filename.
+Keep editions grouped by month, newest first. Follow an existing row: relative edition link, ISO date, visible date and lead headline, and data-search containing the date and headlines. Keep each edition URL unique. Update the homepage lead only when the latest indexed edition changes or its lead is edited.
 
 ---
 

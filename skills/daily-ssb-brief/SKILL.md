@@ -71,7 +71,7 @@ Read `templates/daily-brief-template.html` and replace these placeholders (do no
 
 Keep the sticky Diem masthead, visible topics and guidance, and bottom edition navigation.
 
-The template's `<head>` also links `../assets/theme.css` and `../assets/theme.js`, which provide dark mode and the floating toggle button. Keep both tags in every generated page, and do not add page-specific dark-mode CSS or scripts.
+Keep the template’s shared masthead and controls. The .mast-motto fallback is replaced on each load by assets/mottos.js. assets/theme.js creates the bottom-left theme switch and adjacent GitHub Star link, styled by assets/switch.css. Preserve their relative asset paths and the centered Archive link. Check that one motto, one switch and one Star link appear on the finished page.
 
 ## 5. Save the file
 
@@ -80,16 +80,7 @@ The template's `<head>` also links `../assets/theme.css` and `../assets/theme.js
 
 ## 6. Update index.html
 
-- Open `index.html`.
-- Update the `<p class="updated">Last updated on ...</p>` line to the date being generated.
-- Insert a new entry immediately after the opening `<ul>` tag (so the newest date appears first):
-  ```html
-  <li>
-    <span class="meta">Date</span>
-    <a href="./Dates/<filename>"><dd Month yyyy label></a>
-  </li>
-  ```
-- If an `<li>` linking to that same `Dates/<filename>` already exists, do not add a duplicate — leave the list unchanged but still refresh the "Last updated" line.
+Keep editions grouped by month, newest first. Follow an existing row: relative edition link, ISO date, visible date and lead headline, and data-search containing the date and headlines. Keep each edition URL unique. Update the homepage lead only when the latest indexed edition changes or its lead is edited.
 
 ## 7. Report back
 
