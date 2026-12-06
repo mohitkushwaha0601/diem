@@ -1,30 +1,22 @@
 (function () {
-  var root = document.documentElement;
-  var saved = null;
-  try { saved = localStorage.getItem('theme'); } catch (e) {}
-  var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
-  root.setAttribute('data-theme', dark ? 'dark' : 'light');
-
+  const root = document.documentElement;
+  let saved;
+  try { saved = localStorage.getItem('theme'); } catch {}
+  const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'dark' : 'light';
   document.addEventListener('DOMContentLoaded', function () {
-    // Pages may provide their own #theme-toggle; otherwise a floating one is added.
-    var btn = document.getElementById('theme-toggle');
-    if (!btn) {
-      btn = document.createElement('button');
-      btn.id = 'theme-toggle';
-      btn.type = 'button';
-      btn.className = 'theme-toggle theme-toggle-floating';
-      btn.setAttribute('aria-label', 'Toggle dark mode');
-      document.body.appendChild(btn);
-    }
-    function label() {
-      btn.textContent = root.getAttribute('data-theme') === 'dark' ? 'Light mode' : 'Dark mode';
-    }
-    btn.addEventListener('click', function () {
-      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      try { localStorage.setItem('theme', next); } catch (e) {}
-      label();
+    const control = document.createElement('button');
+    control.id = 'theme-switch';
+    control.type = 'button';
+    control.setAttribute('role', 'switch');
+    control.setAttribute('aria-label', 'Dark mode');
+    control.setAttribute('aria-checked', String(dark));
+    control.addEventListener('click', function () {
+      const next = root.dataset.theme !== 'dark';
+      root.dataset.theme = next ? 'dark' : 'light';
+      control.setAttribute('aria-checked', String(next));
+      try { localStorage.setItem('theme', root.dataset.theme); } catch {}
     });
-    label();
+    document.body.appendChild(control);
   });
 })();

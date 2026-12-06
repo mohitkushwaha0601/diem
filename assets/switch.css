@@ -1,0 +1,8 @@
+#theme-switch {position:fixed;z-index:20;left:max(14px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));width:58px;height:36px;padding:0;border:2px solid #466461;border-radius:30px;background:#eaf0e9;box-shadow:0 2px 8px #0003;cursor:pointer}
+#theme-switch::after {content:"☀";display:grid;place-items:center;position:absolute;left:3px;top:3px;width:26px;height:26px;border-radius:50%;background:#23483f;color:white;font:17px/1 system-ui;transition:transform .22s ease}
+[data-theme=dark] #theme-switch {background:#253c4b;border-color:#96b0bd}
+[data-theme=dark] #theme-switch::after {content:"☾";transform:translateX(22px);background:#e7eff4;color:#183144}
+#theme-switch:focus-visible {outline:3px solid #da803e;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference) {body,header,article,.summary,.cue,.chip,.revision,nav a,.dateplate,dt,dd {transition:background-color .24s ease,color .24s ease,border-color .24s ease}}
+@media(prefers-reduced-motion:reduce) {#theme-switch::after {transition:none}}
+@media print {#theme-switch {display:none}}

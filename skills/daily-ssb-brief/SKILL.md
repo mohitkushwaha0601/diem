@@ -46,7 +46,8 @@ Produces one static HTML page per day for an SSB-prep news archive, built from r
 Read `templates/daily-brief-template.html` and replace these placeholders (do not change the surrounding markup/CSS):
 
 - `{{DATE_LABEL}}` → e.g. `24 September 2026`
-- `{{DATE_FULL}}` → e.g. `Thursday, 24 September 2026`
+- `{{WEEKDAY}}` → e.g. `Thursday`
+- `{{STORY_COUNT}}` → number of stories. Fill `{{PREVIOUS_EDITION}}` and `{{NEXT_EDITION}}` with relative links using rel="prev" and rel="next" to the nearest indexed dates. Omit missing neighbors and update the neighboring editions when inserting a date. Preserve the centered Archive link.
 - `{{NAV_ITEMS}}` → one `<a href="#slug">Short Label</a>` per story, concatenated with no separator. `slug` is a short descriptive anchor id (e.g. `defence`, `sanctions`, `summit`) — not `topic-1`.
 - `{{NEWS_ITEMS}}` → one `<article id="slug">` block per story, in this exact shape:
   ```html
@@ -68,7 +69,7 @@ Read `templates/daily-brief-template.html` and replace these placeholders (do no
   `NN` is a two-digit sequence number (`01`, `02`, …). Number of `<article>` blocks is not fixed — one per researched story.
 - `{{REVISION_POINTS}}` → exactly 3 `<li><strong>Connective theme:</strong> one sentence tying two or more of today's stories together.</li>` items. One of the three must instead be an explicit `<li><strong>Compared with <previous date>:</strong> one sentence naming a concrete thing that changed, advanced, or resolved since the last brief.</li>` (skip this only if this is the first brief in the archive, and say so in your report).
 
-The template already includes the `.home-link` element pointing back to `../index.html` — leave it as is.
+Keep the sticky Diem masthead, visible topics and guidance, and bottom edition navigation.
 
 The template's `<head>` also links `../assets/theme.css` and `../assets/theme.js`, which provide dark mode and the floating toggle button. Keep both tags in every generated page, and do not add page-specific dark-mode CSS or scripts.
 

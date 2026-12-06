@@ -40,3 +40,6 @@ footer {padding:32px 0}
  li a {grid-template-columns:1fr auto;gap:4px 10px}
  time {grid-column:1/-1}
 }
+header {position:sticky;top:0;z-index:10;background:var(--paper)}
+#archive {scroll-margin-top:125px}
+footer {padding-bottom:80px}

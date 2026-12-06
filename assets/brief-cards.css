@@ -31,3 +31,20 @@ article dd {color:var(--ink)}
 }
 @media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
 @media print {.tools,.mast,.quick,.endlinks {display:none}}
+
+header.site-mast {position:sticky;top:0;z-index:10;border:0;padding:0}
+.edition-band {background:#122f39;color:white;border-bottom:4px solid #d69b63}
+.edition .edition-meta {margin:7px 0 0;color:#dce7e7}
+.edition-band a.quick {color:white}
+.tools {display:block}
+.tools h2 {font:700 1rem/1.4 system-ui;margin:0}
+.tools p {margin:14px 0 0;max-width:87ch}
+article,#revision-title,#method {scroll-margin-top:78px}
+.endlinks {display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.endlinks a[rel=prev] {grid-column:1;grid-row:1}
+.endlinks .archive-link {grid-column:2;grid-row:1;text-align:center}
+.endlinks a[rel=next] {grid-column:3;grid-row:1;text-align:right}
+footer {padding-bottom:80px}
+.tools nav {display:flex;flex-wrap:wrap;gap:8px}
+.tools nav a {padding:8px 12px;border-radius:20px;text-align:center;font:650 .87rem/1.5 system-ui}
+@media(max-width:600px){.tools nav {display:grid}}
