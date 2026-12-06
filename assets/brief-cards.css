@@ -48,3 +48,5 @@ footer {padding-bottom:80px}
 .tools nav {display:flex;flex-wrap:wrap;gap:8px}
 .tools nav a {padding:8px 12px;border-radius:20px;text-align:center;font:650 .87rem/1.5 system-ui}
 @media(max-width:600px){.tools nav {display:grid}}
+
+.mast-motto {max-width:55%;text-align:right;text-wrap:balance;font:italic clamp(.85rem,2.2vw,1.05rem)/1.35 Georgia,serif;color:#dce7e7}

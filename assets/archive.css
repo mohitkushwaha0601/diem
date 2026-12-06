@@ -43,3 +43,5 @@ footer {padding:32px 0}
 header {position:sticky;top:0;z-index:10;background:var(--paper)}
 #archive {scroll-margin-top:125px}
 footer {padding-bottom:80px}
+
+.mast-motto {max-width:55%;text-align:right;text-wrap:balance;font:italic clamp(.85rem,2.2vw,1.05rem)/1.35 Georgia,serif;color:var(--muted)}
