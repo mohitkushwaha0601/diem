@@ -1,16 +1,16 @@
 ---
-name: daily-ssb-brief
-description: Use when the user asks to generate today's (or a given date's) SSB current-affairs brief page for this repo — researching real headlines across India, Defence, Geopolitics, International, Politics, Economy, Sports, etc., writing SSB-style pointers for each, filling templates/daily-brief-template.html, saving it under Dates/, and updating index.html with the new date link.
+name: daily-brief
+description: Use when the user asks to generate today's (or a given date's) current-affairs brief page for this repo — researching real headlines across India, Defence, Geopolitics, International, Politics, Economy, Sports, etc., writing discussion pointers for each, filling templates/daily-brief-template.html, saving it under Dates/, and updating index.html with the new date link.
 ---
 
-# Daily SSB current-affairs brief
+# Daily current-affairs brief
 
-Produces one static HTML page per day for an SSB-prep news archive, built from real, sourced headlines.
+Produces one static HTML page per day for a daily news archive, built from real, sourced headlines.
 
 ## 1. Research (do this first, every time)
 
-- Use web search/fetch to find **today's real news** (or the date given by the user). Think from an SSB-preparation lens: India, Defence/DRDO, domestic affairs, politics, economy, international affairs/geopolitics, science/tech and sports are reference points to widen your search, not a fixed checklist or quota — a genuinely consequential story from any subject area qualifies, and no single beat (including DRDO) should be forced in when nothing significant happened there that day.
-- Aim for 10–16 distinct, consequential stories if sourcing supports them; fewer is better than filler. Rank purely by actual significance to SSB preparation, not by category quotas or even beat coverage — allow multiple stories from one beat when merited, and skip a beat entirely (noting the gap) when nothing significant happened.
+- Use web search/fetch to find **today's real news** (or the date given by the user). Think from a current-affairs lens: India, Defence/DRDO, domestic affairs, politics, economy, international affairs/geopolitics, science/tech and sports are reference points to widen your search, not a fixed checklist or quota — a genuinely consequential story from any subject area qualifies, and no single beat (including DRDO) should be forced in when nothing significant happened there that day.
+- Aim for 10–16 distinct, consequential stories if sourcing supports them; fewer is better than filler. Rank purely by actual significance to discussion and interview preparation, not by category quotas or even beat coverage — allow multiple stories from one beat when merited, and skip a beat entirely (noting the gap) when nothing significant happened.
 - For every story, get a real, working source URL (Reuters, BBC, AP, PIB, major outlets, etc.). Never fabricate a headline, quote, figure or link. Cross-check consequential or contested claims against a second independent outlet or an official primary source (DRDO, PIB, Ministry of Defence, Parliament, RBI, UN, etc.).
 - Note the outlet + date in the citation text (e.g. "Reuters, 24 Sep").
 
@@ -26,7 +26,7 @@ Produces one static HTML page per day for an SSB-prep news archive, built from r
 
 - Distinguish a reported allegation from an established finding. Distinguish an announced proposal from a completed outcome.
 - No partisan conclusions. Attribute claims to the party making them ("X alleges…", not "X did…") when unproven.
-- Keep SSB cues practical and balanced, not ideological.
+- Keep Discussion cues practical and balanced, not ideological.
 
 ## 3. Per-story content (write all of these for each headline)
 
@@ -37,7 +37,7 @@ Produces one static HTML page per day for an SSB-prep news archive, built from r
 - `importance` (Why it matters?): 1–2 sentences.
 - `india_angle` (India's stand/perspective): 1–2 sentences on why this news matters to India specifically, or India's stated position — even for non-India stories, tie it to Indian interest, strategy or precedent. If genuinely no India angle exists, say so briefly rather than forcing one.
 - `viewpoints` (Competing viewpoints): 1–2 sentences presenting both sides fairly.
-- `cue` (SSB cue): one practical line telling the reader how to talk about this in a GD/Lecturette/PI.
+- `cue` (Discussion cue): one practical line telling the reader how to talk about this in a GD/Lecturette/PI.
 - `explore`: 3–6 short one/two-word keywords for further reading, directly related to the story (e.g. for a NATO–Russia–Ukraine story: `NATO`, `Global impact`, `Baltics`, `Sanctions`).
 - `source`: one or more real `<a href="URL">Outlet, DD Mon</a>` links, semicolon-separated if more than one. Use "Source:" singular or "Sources:" plural depending on count.
 
@@ -61,7 +61,7 @@ Read `templates/daily-brief-template.html` and replace these placeholders (do no
       <dt>India's stance</dt><dd>India angle text.</dd>
       <dt>Competing viewpoints</dt><dd>Viewpoints text.</dd>
     </dl>
-    <p class="cue"><strong>SSB cue:</strong> Cue text.</p>
+    <p class="cue"><strong>Discussion cue:</strong> Cue text.</p>
     <p class="explore"><strong>Explore:</strong> <span class="chip">Keyword</span> <span class="chip">Keyword</span> <span class="chip">Keyword</span></p>
     <p class="source">Source(s): <a href="URL">Outlet, DD Mon</a>.</p>
   </article>
