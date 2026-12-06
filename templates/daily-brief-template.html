@@ -6,36 +6,26 @@
   <meta name="description" content="{{DATE_LABEL}} current affairs brief: facts, relevance, competing viewpoints, and discussion cues.">
   <title>{{DATE_LABEL}} | Current Affairs Brief</title>
   <style>
-    :root {
-      color-scheme: light;
-      --ink:#182c39;
-      --muted:#51626b;
-      --navy:#153a50;
-      --saffron:#c86529;
-      --green:#24715d;
-      --paper:#f5f3ed;
-      --line:#d9dfdc;
-    }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
       background: var(--paper);
       color: var(--ink);
-      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+      font: 16px/1.6 var(--sans);
     }
-    a { color:#125c75; text-underline-offset: 3px; }
+    a { color:var(--green); text-underline-offset: 3px; }
     a:focus-visible { outline:3px solid var(--saffron); outline-offset:3px; }
     .wrap { width: min(1100px, calc(100% - 20px)); margin: auto; }
     header {
       background: var(--navy);
-      color:#fff;
+      color:var(--on-band);
       border-bottom: 6px solid var(--saffron);
       padding: 28px 0 24px;
     }
     .eyebrow {
       margin:0 0 8px;
-      color:#ffd5aa;
+      color:var(--band-muted);
       font-size:.72rem;
       font-weight:800;
       letter-spacing:.12em;
@@ -43,12 +33,12 @@
     }
     h1 {
       margin:0;
-      font:700 clamp(2rem,7vw,4.3rem)/1.08 Georgia, serif;
+      font:700 clamp(2rem,7vw,4.3rem)/1.08 var(--serif);
     }
     header p:last-child {
       max-width:780px;
       margin:16px 0 0;
-      color:#e1ebed;
+      color:var(--band-muted);
       font-size:0.98rem;
     }
     main { padding:20px 0 48px; }
@@ -60,14 +50,14 @@
       padding:10px 16px;
       border-radius:999px;
       background:var(--navy);
-      color:#fff;
+      color:var(--on-band);
       font-size:.92rem;
       font-weight:700;
       text-decoration:none;
     }
-    .home-link:hover { background:#1c4963; }
+    .home-link:hover { background:var(--band); }
     .intro {
-      background:#fff;
+      background:var(--surface);
       border:1px solid var(--line);
       border-left:5px solid var(--green);
       padding:18px 16px;
@@ -85,7 +75,7 @@
     nav a {
       flex:1 1 calc(50% - 8px);
       min-width:120px;
-      background:#e1ebe9;
+      background:var(--wash);
       padding:8px 12px;
       border-radius:20px;
       font-size:.87rem;
@@ -103,12 +93,12 @@
       display:flex;
       flex-direction:column;
       min-width:0;
-      background:#fff;
+      background:var(--surface);
       border:1px solid var(--line);
       border-top:4px solid var(--green);
       border-radius:5px;
       padding:18px;
-      box-shadow:0 3px 14px #172c390c;
+      box-shadow:0 3px 14px color-mix(in srgb, var(--ink) 5%, transparent);
     }
     .tag {
       margin:0 0 9px;
@@ -120,12 +110,12 @@
     }
     h2 {
       margin:0 0 12px;
-      font:700 clamp(1.35rem,4vw,1.7rem)/1.25 Georgia,serif;
+      font:700 clamp(1.35rem,4vw,1.7rem)/1.25 var(--serif);
     }
     .summary {
       margin:0;
       padding:12px 14px;
-      background:#f2f6f4;
+      background:var(--wash);
       border-radius:4px;
     }
     .label { color:var(--navy); font-weight:750; }
@@ -135,7 +125,7 @@
     .cue {
       margin:auto 0 12px;
       padding:12px 14px;
-      background:#fff1e3;
+      background:var(--cue-wash);
       border-left:3px solid var(--saffron);
     }
     .source { margin:0; font-size:.85rem; overflow-wrap:anywhere; }
@@ -145,7 +135,7 @@
       display:inline-block;
       margin:4px 6px 0 0;
       padding:3px 10px;
-      background:#eef3f1;
+      background:var(--wash);
       border:1px solid var(--line);
       border-radius:999px;
       font-size:.78rem;
@@ -155,7 +145,7 @@
     .revision {
       margin-top:26px;
       background:var(--navy);
-      color:#fff;
+      color:var(--on-band);
       padding:20px 18px;
       border-radius:5px;
     }
@@ -178,7 +168,7 @@
       nav a { flex:0 0 auto; }
     }
     @media print {
-      body { background:#fff; }
+      body { background:var(--surface); }
       header { padding:15px 0; }
       article,.intro,.revision { break-inside:avoid; box-shadow:none; }
       nav { display:none; }

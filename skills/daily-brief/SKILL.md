@@ -71,6 +71,8 @@ Read `templates/daily-brief-template.html` and replace these placeholders (do no
 
 Keep the sticky Diem masthead, visible topics and guidance, and bottom edition navigation.
 
+Use the colour and font variables in `assets/theme.css` for both light and dark modes. Use `--serif` for headlines and `--sans` for body text and controls. Preserve the template’s stylesheet order so new editions inherit the same visual roles as the homepage.
+
 Keep the template’s shared masthead and controls. The .mast-motto fallback is replaced on each load by assets/mottos.js. assets/theme.js creates the bottom-left theme switch and adjacent GitHub Star link, styled by assets/switch.css. Preserve their relative asset paths and the centered Archive link. Check that one motto, one switch and one Star link appear on the finished page.
 
 ## 5. Save the file
