@@ -1,17 +1,17 @@
 ---
 mode: agent
 name: detailed
-description: Research, write, and publish today's SSB current-affairs brief using verified real-world headlines, with India-centric strategic analysis and archive/index updates.
+description: Research, write, and publish today's current-affairs brief using verified real-world headlines, with India-centric strategic analysis and archive/index updates.
 argument-hint: <date, e.g. 25 September 2026>
 ---
 
-# SSB Current-Affairs Daily Brief
+# Current-Affairs Daily Brief
 
-Generate today's **SSB-focused current-affairs brief** for the requested date.
+Generate today's **current-affairs brief** for the requested date.
 
-The objective is not to produce a generic news roundup. Identify the **most relevant, discussion-worthy, strategically significant current events** that an SSB aspirant should know for GD, Lecturette, PI, and general awareness.
+The objective is not to produce a generic news roundup. Identify the **most relevant, discussion-worthy, strategically significant current events** that a reader should know for GD, Lecturette, PI, and general awareness.
 
-The final page should be detailed enough that I can understand the story, its background, India's interests, competing viewpoints, and how to discuss it in SSB **without needing to open multiple other articles**.
+The final page should be detailed enough that I can understand the story, its background, India's interests, competing viewpoints, and how to discuss it in discussion **without needing to open multiple other articles**.
 
 ---
 
@@ -125,7 +125,7 @@ However:
 
 **Do NOT force one story into every category.**
 
-Skip a category completely if there is no genuinely notable SSB-relevant development.
+Skip a category completely if there is no genuinely notable relevant development.
 
 Prioritize stories based on:
 
@@ -140,7 +140,7 @@ Prioritize stories based on:
 - technological significance
 - international relations
 - issues likely to generate GD/lecturette discussion
-- issues useful for SSB PI awareness
+- issues useful for PI awareness
 
 Avoid:
 
@@ -256,7 +256,7 @@ Explain the significance at multiple levels where relevant:
 - technological
 - domestic governance
 
-Focus on **why an SSB aspirant should care about this story**.
+Focus on **why a reader should care about this story**.
 
 ---
 
@@ -329,7 +329,7 @@ Keep this section analytical rather than ideological.
 
 ---
 
-## 8. SSB cue
+## 8. Discussion cue
 
 Give **one practical sentence** explaining how an aspirant could use this issue in:
 
@@ -340,7 +340,7 @@ Give **one practical sentence** explaining how an aspirant could use this issue 
 
 Example:
 
-> **SSB Cue:** In a GD on India's strategic autonomy, use this case to discuss how India balances relations with major powers while protecting its own national interests.
+> **Discussion cue:** In a GD on India's strategic autonomy, use this case to discuss how India balances relations with major powers while protecting its own national interests.
 
 The cue should encourage **balanced reasoning**, not memorized talking points.
 
@@ -431,7 +431,7 @@ If reputable sources disagree:
 
 ---
 
-# 8. SSB relevance filter
+# 8. relevance filter
 
 Before including a story, ask:
 
@@ -509,7 +509,7 @@ After completing the research, build today's HTML page using:
 
 Read and follow:
 
-`skills/daily-ssb-brief/SKILL.md`
+`skills/daily-brief/SKILL.md`
 
 The skill file is the authoritative contract for:
 
@@ -524,10 +524,14 @@ The skill file is the authoritative contract for:
 Fill:
 
 - `{{DATE_LABEL}}`
-- `{{DATE_FULL}}`
+- `{{WEEKDAY}}`
+- `{{STORY_COUNT}}`
+- `{{PREVIOUS_EDITION}}` and `{{NEXT_EDITION}}`
 - `{{NAV_ITEMS}}`
 - `{{NEWS_ITEMS}}`
 - `{{REVISION_POINTS}}`
+
+Keep the template’s shared masthead and controls. The .mast-motto fallback is replaced on each load by assets/mottos.js. assets/theme.js creates the bottom-left theme switch and adjacent GitHub Star link, styled by assets/switch.css. Preserve their relative asset paths and the centered Archive link. Check that one motto, one switch and one Star link appear on the finished page.
 
 Do not modify the template structure unless the skill explicitly permits it.
 
@@ -551,20 +555,7 @@ Follow the exact naming convention specified by the skill file if it differs.
 
 # 12. Update index.html
 
-After creating the daily page:
-
-1. Open `index.html`.
-2. Update:
-
-`Last updated on <date>`
-
-to today's requested date.
-
-3. Add today's archive entry in the correct location/order.
-4. If today's entry already exists, **do not create a duplicate**.
-5. Preserve the existing styling and structure.
-6. Do not remove existing archive entries.
-7. Verify that the new archive link points to the correct filename.
+Keep editions grouped by month, newest first. Follow an existing row: relative edition link, ISO date, visible date and lead headline, and data-search containing the date and headlines. Keep each edition URL unique. Update the homepage lead only when the latest indexed edition changes or its lead is edited.
 
 ---
 
@@ -585,7 +576,7 @@ Before finishing, verify:
 - [ ] Every story has all 10 required sections.
 - [ ] India's perspective is included.
 - [ ] Competing viewpoints are balanced.
-- [ ] SSB Cue is practical.
+- [ ] Discussion cue is practical.
 - [ ] Explore has 3–6 keywords.
 - [ ] Revision Points are included.
 - [ ] No filler stories were added merely to populate categories.

@@ -1,23 +1,3 @@
-/* Dark theme overrides for pages in Dates/ and the daily template. */
-.theme-toggle-floating {
-  position: fixed;
-  right: 14px;
-  bottom: 14px;
-  z-index: 100;
-  padding: 9px 14px;
-  border: 1px solid #153a50;
-  border-radius: 999px;
-  background: #153a50;
-  color: #fff;
-  font: 700 12px/1 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  cursor: pointer;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, .25);
-}
-.theme-toggle-floating:hover { background: #1c4963; }
-.theme-toggle-floating:focus-visible { outline: 3px solid #c86529; outline-offset: 3px; }
-
 @media screen {
   html[data-theme="dark"] {
     color-scheme: dark;
@@ -43,5 +23,4 @@
   html[data-theme="dark"] .revision { background: #0e2a40; color: #fff; }
   html[data-theme="dark"] .revision a { color: #9fd6ea; }
   html[data-theme="dark"] article { box-shadow: none; }
-  html[data-theme="dark"] .theme-toggle-floating { background: #e4e9ec; color: #12181d; border-color: #e4e9ec; }
 }

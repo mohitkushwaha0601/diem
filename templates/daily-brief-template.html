@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{DATE_LABEL}} current affairs brief for SSB: facts, relevance, competing viewpoints, and discussion cues.">
+  <meta name="description" content="{{DATE_LABEL}} current affairs brief: facts, relevance, competing viewpoints, and discussion cues.">
   <title>{{DATE_LABEL}} | Current Affairs Brief</title>
   <style>
     :root {
@@ -184,30 +184,20 @@
       nav { display:none; }
     }
   </style>
+  <!-- Shared controls: theme.js renders the switch and GitHub Star link; mottos.js fills the masthead. -->
   <link rel="stylesheet" href="../assets/theme.css">
   <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/brief-cards.css">
+  <link rel="stylesheet" href="../assets/switch.css">
+  <script defer src="../assets/mottos.js"></script>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <p class="eyebrow">Daily intelligence brief · {{DATE_FULL}} · India time</p>
-      <h1>The news, </h1>
-      <p>India • Defence • Geopolitics • International affairs • Politics • Economy • Sports.</p>
-    </div>
-  </header>
-
+  <header class="site-mast"><div class="mast wrap"><a class="wordmark" href="../index.html">Diem</a><span class="mast-motto">Set the pace. Mind the team.</span></div></header>
+  <div class="edition-band"><div class="edition wrap"><div><p class="eyebrow">Current affairs</p><h1>{{DATE_LABEL}}</h1><p class="edition-meta">{{WEEKDAY}} · {{STORY_COUNT}} stories</p></div><a class="quick" href="#revision-title">60-second revision ↓</a></div></div>
   <main class="wrap">
-    <a class="home-link" href="../index.html" aria-label="Go to homepage">Home</a>
-
-    <section class="intro" aria-labelledby="method">
-      <h2 id="method">How to speak</h2>
-      <p>Use <strong>fact → stakeholders → why it matters → trade-off → practical conclusion</strong>. Distinguish a reported allegation from a finding; do not confuse an announced proposal with a completed outcome. Aim for a calm 30-45-second answer, not a memorised editorial.</p>
-    </section>
-
-    <nav aria-label="Jump to topics">
+    <div class="tools"><h2>Topics</h2><nav aria-label="Jump to topics">
       {{NAV_ITEMS}}
-    </nav>
-
+    </nav><p id="method">Use <strong>fact → stakeholders → why it matters → trade-off → practical conclusion</strong>. Distinguish a reported allegation from a finding; do not confuse an announced proposal with a completed outcome. Aim for a calm 30-45-second answer, not a memorised editorial.</p></div>
     <section class="grid" aria-label="Today's major headlines">
       {{NEWS_ITEMS}}
     </section>
@@ -218,10 +208,11 @@
         {{REVISION_POINTS}}
       </ol>
     </section>
+  <div class="endlinks" role="navigation" aria-label="Edition navigation">{{PREVIOUS_EDITION}}<a class="archive-link" href="../index.html#archive">Archive</a>{{NEXT_EDITION}}</div>
   </main>
 
   <footer>
-    <div class="wrap">Prepared for SSB Group Discussion, Lecturette and Personal Interview on {{DATE_LABEL}}. Summaries and viewpoints are original study notes, not reproductions of linked reporting. Follow source updates before quoting figures; political accusations and sabotage attributions remain attributed claims.</div>
+    <div class="wrap">Prepared for Group Discussion, Lecturette and Personal Interview on {{DATE_LABEL}}. Summaries and viewpoints are original study notes, not reproductions of linked reporting. Follow source updates before quoting figures; political accusations and sabotage attributions remain attributed claims.</div>
   </footer>
 </body>
 </html>
