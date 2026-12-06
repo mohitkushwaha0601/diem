@@ -531,7 +531,7 @@ Fill:
 - `{{NEWS_ITEMS}}`
 - `{{REVISION_POINTS}}`
 
-Keep the template’s shared masthead and controls. The .mast-motto fallback is replaced on each load by assets/mottos.js. assets/theme.js creates the bottom-left theme switch and adjacent GitHub Star link, styled by assets/switch.css. Preserve their relative asset paths and the centered Archive link. Check that one motto, one switch and one Star link appear on the finished page.
+Use the shared palette and typography from `assets/theme.css` as described in the daily-brief skill. Keep the template’s shared masthead and controls. The .mast-motto fallback is replaced on each load by assets/mottos.js. assets/theme.js creates the bottom-left theme switch and adjacent GitHub Star link, styled by assets/switch.css. Preserve their relative asset paths and the centered Archive link. Check that one motto, one switch and one Star link appear on the finished page.
 
 Do not modify the template structure unless the skill explicitly permits it.
 
