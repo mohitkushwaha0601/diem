@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="7 December 2026 current affairs brief: facts, relevance, competing viewpoints, and discussion cues.">
+  <title>7 December 2026 | Current Affairs Brief</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 var(--sans);
+    }
+    a { color:var(--green); text-underline-offset: 3px; }
+    a:focus-visible { outline:3px solid var(--saffron); outline-offset:3px; }
+    .wrap { width: min(1100px, calc(100% - 20px)); margin: auto; }
+    header {
+      background: var(--navy);
+      color:var(--on-band);
+      border-bottom: 6px solid var(--saffron);
+      padding: 28px 0 24px;
+    }
+    .eyebrow {
+      margin:0 0 8px;
+      color:var(--band-muted);
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    h1 {
+      margin:0;
+      font:700 clamp(2rem,7vw,4.3rem)/1.08 var(--serif);
+    }
+    header p:last-child {
+      max-width:780px;
+      margin:16px 0 0;
+      color:var(--band-muted);
+      font-size:0.98rem;
+    }
+    main { padding:20px 0 48px; }
+    .home-link {
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      margin:0 0 18px;
+      padding:10px 16px;
+      border-radius:999px;
+      background:var(--navy);
+      color:var(--on-band);
+      font-size:.92rem;
+      font-weight:700;
+      text-decoration:none;
+    }
+    .home-link:hover { background:var(--band); }
+    .intro {
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-left:5px solid var(--green);
+      padding:18px 16px;
+      margin-bottom:18px;
+    }
+    .intro h2 { margin:0 0 8px; font-size:1.1rem; }
+    .intro p { margin:0 0 9px; }
+    .intro p:last-child { margin-bottom:0; }
+    nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin:0 0 18px;
+    }
+    nav a {
+      flex:1 1 calc(50% - 8px);
+      min-width:120px;
+      background:var(--wash);
+      padding:8px 12px;
+      border-radius:20px;
+      font-size:.87rem;
+      font-weight:650;
+      text-decoration:none;
+      text-align:center;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    article {
+      display:flex;
+      flex-direction:column;
+      min-width:0;
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-top:4px solid var(--green);
+      border-radius:5px;
+      padding:18px;
+      box-shadow:0 3px 14px color-mix(in srgb, var(--ink) 5%, transparent);
+    }
+    .tag {
+      margin:0 0 9px;
+      color:var(--green);
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.1em;
+      text-transform:uppercase;
+    }
+    h2 {
+      margin:0 0 12px;
+      font:700 clamp(1.35rem,4vw,1.7rem)/1.25 var(--serif);
+    }
+    .summary {
+      margin:0;
+      padding:12px 14px;
+      background:var(--wash);
+      border-radius:4px;
+    }
+    .label { color:var(--navy); font-weight:750; }
+    dl { margin:13px 0; }
+    dt { font-weight:800; color:var(--navy); margin-top:12px; }
+    dd { margin:2px 0 0; color:var(--muted); }
+    .cue {
+      margin:auto 0 12px;
+      padding:12px 14px;
+      background:var(--cue-wash);
+      border-left:3px solid var(--saffron);
+    }
+    .source { margin:0; font-size:.85rem; overflow-wrap:anywhere; }
+    .explore { margin:0 0 10px; font-size:.85rem; color:var(--muted); }
+    .explore strong { color:var(--navy); }
+    .chip {
+      display:inline-block;
+      margin:4px 6px 0 0;
+      padding:3px 10px;
+      background:var(--wash);
+      border:1px solid var(--line);
+      border-radius:999px;
+      font-size:.78rem;
+      font-weight:650;
+      color:var(--green);
+    }
+    .revision {
+      margin-top:26px;
+      background:var(--navy);
+      color:var(--on-band);
+      padding:20px 18px;
+      border-radius:5px;
+    }
+    .revision h2 { margin-bottom:9px; }
+    .revision ol { margin:0; padding-left:23px; }
+    .revision li { margin:5px 0; }
+    footer {
+      border-top:1px solid var(--line);
+      padding:18px 0 28px;
+      color:var(--muted);
+      font-size:.85rem;
+    }
+    @media (min-width: 760px) {
+      .wrap { width:min(1100px,calc(100% - 36px)); }
+      header { padding:45px 0 40px; }
+      .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      article { padding:22px; }
+      .intro { padding:20px 24px; }
+      .revision { padding:24px; }
+      nav a { flex:0 0 auto; }
+    }
+    @media print {
+      body { background:var(--surface); }
+      header { padding:15px 0; }
+      article,.intro,.revision { break-inside:avoid; box-shadow:none; }
+      nav { display:none; }
+    }
+  </style>
+  <!-- Shared controls: theme.js renders the switch and GitHub Star link; mottos.js fills the masthead. -->
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/brief-cards.css">
+  <link rel="stylesheet" href="../assets/switch.css">
+  <script defer src="../assets/mottos.js"></script>
+</head>
+<body>
+  <header class="site-mast"><div class="mast wrap"><a class="wordmark" href="../index.html">Diem</a><span class="mast-motto">Set the pace. Mind the team.</span></div></header>
+  <div class="edition-band"><div class="edition wrap"><div><p class="eyebrow">Current affairs</p><h1>7 December 2026</h1><p class="edition-meta">Monday · 10 stories</p></div><a class="quick" href="#revision-title">60-second revision ↓</a></div></div>
+  <main class="wrap">
+    <div class="tools"><h2>Topics</h2><nav aria-label="Jump to topics">
+      <a href="#state-ratification">State ratification</a><a href="#us-funding">US funding</a><a href="#health-register">Health register</a><a href="#corporate-debt">Corporate debt</a><a href="#court-cases">Court cases</a><a href="#syria">Syria</a><a href="#veterans-welfare">Veterans’ welfare</a><a href="#us-equities">US equities</a><a href="#india-biennale">India Biennale</a><a href="#world-chess">World chess</a>
+    </nav><p id="method">Use <strong>fact → stakeholders → why it matters → trade-off → practical conclusion</strong>. Distinguish a reported allegation from a finding; do not confuse an announced proposal with a completed outcome. Aim for a calm 30-45-second answer, not a memorised editorial.</p></div>
+    <section class="grid" aria-label="Today's major headlines">
+      <article id="state-ratification">
+        <p class="tag">01 / India · Federalism</p>
+        <h2>Five states ratify the amendment on women’s representation and delimitation</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Bihar, Assam, Andhra Pradesh, Madhya Pradesh and Manipur approved the constitutional amendment linking women’s reservation to a redrawing of constituencies. Monday’s votes moved the proposal beyond Parliament and into the state ratification tally. With five approvals, nine more states would be needed to reach the required fourteen.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The 6 December brief listed four scheduled sittings. By Monday evening, five state legislatures had approved the amendment, including Madhya Pradesh.</dd>
+          <dt>Why it matters</dt><dd>Changing representation affects the balance between constituencies, states and Parliament.</dd>
+          <dt>India's stance</dt><dd>State legislatures have a formal vote at this stage. Presidential assent and the work of delimitation are separate steps.</dd>
+          <dt>Competing viewpoints</dt><dd>Supporters see an opportunity to bring more women into legislatures. Critics question how seats will be distributed within and between states.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Explain what a state voted on and which decisions still lie ahead.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Federalism</span> <span class="chip">Women’s reservation</span> <span class="chip">Delimitation</span></p>
+        <p class="source">Sources: <a href="https://timesofindia.indiatimes.com/india/assam-bihar-become-first-states-to-ratify-delimitation-bill/articleshow/136517930.cms">Times of India, 7 Dec</a>; <a href="https://indianexpress.com/article/india/bihar-assam-madhya-pradesh-andhra-pradesh-manipur-ratify-delimitation-women-reservation-bill-10995935/">The Indian Express, 8 Dec</a>.</p>
+      </article>
+      <article id="us-funding">
+        <p class="tag">02 / Geopolitics · United States</p>
+        <h2>US funding dispute puts support for Ukraine at issue</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> With federal funding due to expire on Friday, US lawmakers differed over how long to keep agencies funded. President Donald Trump warned that a shutdown could prompt a halt to Ukraine support and changes to overseas troop deployments. On Monday these were conditional warnings, while Congress still had time to act.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The House was preparing a temporary spending measure and the Senate was pursuing a broader deal. Trump publicly linked the outcome to foreign commitments.</dd>
+          <dt>Why it matters</dt><dd>Uncertainty over appropriations complicates planning for allies that rely on US commitments.</dd>
+          <dt>India's stance</dt><dd>For India, a shift in US overseas commitments would matter to assessments of Washington’s priorities in Europe and Asia.</dd>
+          <dt>Competing viewpoints</dt><dd>A short extension buys negotiating time. A longer agreement gives agencies and partners more certainty.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Separate the funding deadline, the president’s warning and any order that would implement it.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Appropriations</span> <span class="chip">Ukraine</span> <span class="chip">Alliances</span></p>
+        <p class="source">Sources: <a href="https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding">The Guardian, 7 Dec</a>; <a href="https://www.reuters.com/legal/government/shutdown-approaches-us-house-senate-split-over-how-keep-federal-agencies-afloat-2026-12-07/">Reuters, 7 Dec</a>.</p>
+      </article>
+      <article id="health-register">
+        <p class="tag">03 / India · Healthcare</p>
+        <h2>India launches a registration portal for allied healthcare professionals</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The health ministry launched Swasthya Sangam, a common digital system for registering allied and healthcare professionals. A register can help a hospital check the qualifications of someone applying for a post. Its value depends on how qualifications are verified and whether workers can correct mistakes in their records.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Health minister J. P. Nadda launched the national registration platform.</dd>
+          <dt>Why it matters</dt><dd>Reliable records can support recruitment and help planners identify gaps in the workforce.</dd>
+          <dt>India's stance</dt><dd>State councils and the national commission have to make the system work across different qualifications and jurisdictions.</dd>
+          <dt>Competing viewpoints</dt><dd>Common records can make checks easier, while a difficult enrolment process can leave qualified workers out.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Describe how an applicant could correct an inaccurate entry.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Workforce</span> <span class="chip">Qualifications</span> <span class="chip">Registration</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2346613">PIB, 7 Dec</a>.</p>
+      </article>
+      <article id="corporate-debt">
+        <p class="tag">04 / Economy · Credit</p>
+        <h2>Adani Enterprises announces a public bond issue of up to ₹1,000 crore</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Adani Enterprises announced a ₹500 crore base issue of non-convertible debentures, with room to retain a further ₹500 crore if demand exceeds the base amount. Subscriptions were scheduled to open on 9 December. The company said at least three quarters of the proceeds would go towards servicing existing debt.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The company set out the size, opening date and proposed use of the borrowing.</dd>
+          <dt>Why it matters</dt><dd>An announced borrowing limit differs from funds actually subscribed and allotted.</dd>
+          <dt>India's stance</dt><dd>The issue gives Indian investors and lenders a public account of how a company proposes to refinance debt.</dd>
+          <dt>Competing viewpoints</dt><dd>Refinancing can make repayment schedules easier to manage. Interest and principal still depend on the issuer’s ability to pay.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What would you compare with the announcement once the allotment figures are released?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Corporate bonds</span> <span class="chip">Refinancing</span> <span class="chip">Allotment</span></p>
+        <p class="source">Sources: <a href="https://www.adanienterprises.com/newsroom/media-releases/adani-enterprises-to-launch-its-4th-public-issue-of-ncds-of-1000-crore">Adani Enterprises, 7 Dec</a>; <a href="https://ianslive.in/category/Business/2">IANS, 7 Dec</a>.</p>
+      </article>
+      <article id="court-cases">
+        <p class="tag">05 / India · Justice</p>
+        <h2>Legal affairs department launches a portal to manage government litigation</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> At a New Delhi conference, the Department of Legal Affairs introduced a litigation management portal. For a person with a claim against the government, the practical question is whether the responsible department can locate the file, act on time and settle cases where the facts justify doing so.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The department brought officials together to review how the government prevents, handles and resolves litigation.</dd>
+          <dt>Why it matters</dt><dd>A missed deadline or a routine appeal can prolong a dispute and increase costs for everyone involved.</dd>
+          <dt>India's stance</dt><dd>Indian ministries can use better case records to identify repeated disputes and review their own administrative decisions.</dd>
+          <dt>Competing viewpoints</dt><dd>Central tracking can flag delays, but deciding whether to appeal still requires legal judgment about each case.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which measure would reveal whether a portal helps people resolve disputes sooner?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Case tracking</span> <span class="chip">Appeals</span> <span class="chip">Resolution</span></p>
+        <p class="source">Sources: <a href="https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2346784">PIB, 7 Dec</a>; <a href="https://thedeshvaani.com/ministry-of-law-and-justice-organises-conference-on-government-litigation-management/">The Desh Vaani, 7 Dec</a>.</p>
+      </article>
+      <article id="syria">
+        <p class="tag">06 / International · Reconstruction</p>
+        <h2>Displaced Syrians face another winter as Damascus prepares to mark Assad’s fall</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> On the eve of the second anniversary of Bashar Assad’s fall, a parade took place in Damascus. Associated Press also reported from northwest Syria, where families remained in camps and the cost of heating weighed on households. Those accounts give two different views of what the political transition has meant.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Monday’s parade preceded the 8 December anniversary. Reporting from displacement camps documented continuing barriers to returning home.</dd>
+          <dt>Why it matters</dt><dd>Destroyed housing and high winter costs can keep people displaced long after a change in government.</dd>
+          <dt>India's stance</dt><dd>For India, reconstruction and humanitarian assistance raise distinct questions about what outside partners can deliver to households.</dd>
+          <dt>Competing viewpoints</dt><dd>Rebuilding national institutions matters, while displaced families also need shelter and basic services this winter.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What evidence would show that returning home is a realistic choice for a family?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Displacement</span> <span class="chip">Reconstruction</span> <span class="chip">Heating</span></p>
+        <p class="source">Source: <a href="https://www.timesunion.com/news/world/article/2-years-after-assad-syria-faces-multiple-crises-22568195.php">Associated Press, 7 Dec</a>.</p>
+      </article>
+      <article id="veterans-welfare">
+        <p class="tag">07 / India · Defence</p>
+        <h2>Defence minister appeals for veterans’ welfare contributions on Armed Forces Flag Day</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> India observed Armed Forces Flag Day on 7 December. The defence minister appealed for contributions to the welfare fund supporting veterans, bereaved families and others eligible for assistance. The annual observance gives the public a way to participate and raises a practical question about how families find the support available to them.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The ministry issued its appeal for the Armed Forces Flag Day Fund.</dd>
+          <dt>Why it matters</dt><dd>Families may face financial and administrative difficulties after bereavement or the end of service.</dd>
+          <dt>India's stance</dt><dd>India uses the fund alongside its wider arrangements for veterans’ welfare.</dd>
+          <dt>Competing viewpoints</dt><dd>An annual appeal can attract public attention, while families need reliable assistance throughout the year.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> How would a welfare office establish whether eligible families are receiving assistance?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Veterans</span> <span class="chip">Family welfare</span> <span class="chip">Flag Day</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346791&amp;lang=2&amp;reg=48">PIB, 7 Dec</a>.</p>
+      </article>
+      <article id="us-equities">
+        <p class="tag">08 / Economy · Markets</p>
+        <h2>US technology shares help pull major stock indices lower</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The S&amp;P 500 fell about 1% on Monday and the Nasdaq about 1.5%. Nvidia weighed heavily on the market after disclosing a delay in its quarterly filing. The filing notice and the day’s trading answer different questions: one records what the company disclosed, the other records how investors priced shares.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Major US stock indices finished lower. Nvidia’s earlier notice to the securities regulator remained a focus for investors.</dd>
+          <dt>Why it matters</dt><dd>A large company’s share price can move a weighted index even when the experience of other firms differs.</dd>
+          <dt>India's stance</dt><dd>For Indian readers tracking global technology demand, company disclosures give more detail than a single US index close.</dd>
+          <dt>Competing viewpoints</dt><dd>A delay warrants scrutiny. A price decline alone cannot establish why accounts were delayed or what the eventual filing will show.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Use the regulatory filing to describe the known facts before interpreting the market move.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Index weights</span> <span class="chip">Disclosures</span> <span class="chip">Technology</span></p>
+        <p class="source">Sources: <a href="https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b">Associated Press, 7 Dec</a>; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm?trk=public_post_comment-text">US SEC filing, 4 Dec</a>.</p>
+      </article>
+      <article id="india-biennale">
+        <p class="tag">09 / Culture · Heritage</p>
+        <h2>India Biennale opens across more than 20 Delhi venues</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The prime minister inaugurated the India Biennale, a programme of art, architecture and design planned across more than 20 Delhi venues over 108 days. One exhibition at Purana Qila traces objects returned to India, connecting the public display of an artefact with the work of documenting its origins and recovering it.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The formal inauguration took place in New Delhi on Monday.</dd>
+          <dt>Why it matters</dt><dd>Showing where an object came from helps visitors understand why its return matters.</dd>
+          <dt>India's stance</dt><dd>Indian museums and researchers can use provenance records to support both exhibitions and restitution claims.</dd>
+          <dt>Competing viewpoints</dt><dd>Major venues attract large audiences, while thoughtful interpretation determines what visitors learn about an object’s history.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What should a museum label tell visitors about an object that has been returned?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Provenance</span> <span class="chip">Restitution</span> <span class="chip">Museums</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346802&amp;lang=1&amp;reg=48">PIB, 7 Dec</a>.</p>
+      </article>
+      <article id="world-chess">
+        <p class="tag">10 / Sport · Chess</p>
+        <h2>Gukesh wins game 11 to cut Sindarov’s world championship lead to one point</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> D. Gukesh earned his first win of the world championship match in Geneva, beating Javokhir Sindarov with the black pieces. The result left Sindarov ahead 6–5 with three scheduled games remaining. For the defending champion, the win restored a route to levelling the match through the remaining classical games.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Gukesh won game 11 after ten games without a victory in the match.</dd>
+          <dt>Why it matters</dt><dd>A one-point margin changes the risks each player can afford in the final rounds.</dd>
+          <dt>India's stance</dt><dd>India’s defending champion narrowed the deficit in his title defence.</dd>
+          <dt>Competing viewpoints</dt><dd>The trailing player needs winning chances, while the leader can benefit from positions that limit risk.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Explain how one win changed the score and what a draw in the next game would mean.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">World championship</span> <span class="chip">Match score</span> <span class="chip">Endgame</span></p>
+        <p class="source">Sources: <a href="https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/">FIDE, 7 Dec</a>; <a href="https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11">Chess.com, 7 Dec</a>.</p>
+      </article>
+    </section>
+
+    <section class="revision" aria-labelledby="revision-title">
+      <h2 id="revision-title">60-second revision: three useful connections</h2>
+      <ol>
+        <li><strong>Compared with 6 December:</strong> Four states had scheduled sittings on representation. Five have now ratified the amendment, leaving nine more approvals needed.</li>
+        <li><strong>Records people can use:</strong> A healthcare register helps verify a worker’s qualifications, while case tracking can show which department owes a litigant an answer.</li>
+        <li><strong>Reading a disclosure:</strong> The Indian bond announcement gives a proposed borrowing limit, and Nvidia’s filing notice records a delay. Each leaves an outcome for readers to check later.</li>
+      </ol>
+    </section>
+  <div class="endlinks" role="navigation" aria-label="Edition navigation"><a rel="prev" href="06december2026.html">← 6 December</a><a class="archive-link" href="../index.html#archive">Archive</a></div>
+  </main>
+
+  <footer>
+    <div class="wrap">Prepared for Group Discussion, Lecturette and Personal Interview on 7 December 2026. Summaries and viewpoints are original study notes, not reproductions of linked reporting. Follow source updates before quoting figures; political accusations and sabotage attributions remain attributed claims.</div>
+  </footer>
+</body>
+</html>
