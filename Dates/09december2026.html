@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="9 December 2026 current affairs brief: facts, relevance, competing viewpoints, and discussion cues.">
+  <title>9 December 2026 | Current Affairs Brief</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 var(--sans);
+    }
+    a { color:var(--green); text-underline-offset: 3px; }
+    a:focus-visible { outline:3px solid var(--saffron); outline-offset:3px; }
+    .wrap { width: min(1100px, calc(100% - 20px)); margin: auto; }
+    header {
+      background: var(--navy);
+      color:var(--on-band);
+      border-bottom: 6px solid var(--saffron);
+      padding: 28px 0 24px;
+    }
+    .eyebrow {
+      margin:0 0 8px;
+      color:var(--band-muted);
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    h1 {
+      margin:0;
+      font:700 clamp(2rem,7vw,4.3rem)/1.08 var(--serif);
+    }
+    header p:last-child {
+      max-width:780px;
+      margin:16px 0 0;
+      color:var(--band-muted);
+      font-size:0.98rem;
+    }
+    main { padding:20px 0 48px; }
+    .home-link {
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      margin:0 0 18px;
+      padding:10px 16px;
+      border-radius:999px;
+      background:var(--navy);
+      color:var(--on-band);
+      font-size:.92rem;
+      font-weight:700;
+      text-decoration:none;
+    }
+    .home-link:hover { background:var(--band); }
+    .intro {
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-left:5px solid var(--green);
+      padding:18px 16px;
+      margin-bottom:18px;
+    }
+    .intro h2 { margin:0 0 8px; font-size:1.1rem; }
+    .intro p { margin:0 0 9px; }
+    .intro p:last-child { margin-bottom:0; }
+    nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin:0 0 18px;
+    }
+    nav a {
+      flex:1 1 calc(50% - 8px);
+      min-width:120px;
+      background:var(--wash);
+      padding:8px 12px;
+      border-radius:20px;
+      font-size:.87rem;
+      font-weight:650;
+      text-decoration:none;
+      text-align:center;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    article {
+      display:flex;
+      flex-direction:column;
+      min-width:0;
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-top:4px solid var(--green);
+      border-radius:5px;
+      padding:18px;
+      box-shadow:0 3px 14px color-mix(in srgb, var(--ink) 5%, transparent);
+    }
+    .tag {
+      margin:0 0 9px;
+      color:var(--green);
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.1em;
+      text-transform:uppercase;
+    }
+    h2 {
+      margin:0 0 12px;
+      font:700 clamp(1.35rem,4vw,1.7rem)/1.25 var(--serif);
+    }
+    .summary {
+      margin:0;
+      padding:12px 14px;
+      background:var(--wash);
+      border-radius:4px;
+    }
+    .label { color:var(--navy); font-weight:750; }
+    dl { margin:13px 0; }
+    dt { font-weight:800; color:var(--navy); margin-top:12px; }
+    dd { margin:2px 0 0; color:var(--muted); }
+    .cue {
+      margin:auto 0 12px;
+      padding:12px 14px;
+      background:var(--cue-wash);
+      border-left:3px solid var(--saffron);
+    }
+    .source { margin:0; font-size:.85rem; overflow-wrap:anywhere; }
+    .explore { margin:0 0 10px; font-size:.85rem; color:var(--muted); }
+    .explore strong { color:var(--navy); }
+    .chip {
+      display:inline-block;
+      margin:4px 6px 0 0;
+      padding:3px 10px;
+      background:var(--wash);
+      border:1px solid var(--line);
+      border-radius:999px;
+      font-size:.78rem;
+      font-weight:650;
+      color:var(--green);
+    }
+    .revision {
+      margin-top:26px;
+      background:var(--navy);
+      color:var(--on-band);
+      padding:20px 18px;
+      border-radius:5px;
+    }
+    .revision h2 { margin-bottom:9px; }
+    .revision ol { margin:0; padding-left:23px; }
+    .revision li { margin:5px 0; }
+    footer {
+      border-top:1px solid var(--line);
+      padding:18px 0 28px;
+      color:var(--muted);
+      font-size:.85rem;
+    }
+    @media (min-width: 760px) {
+      .wrap { width:min(1100px,calc(100% - 36px)); }
+      header { padding:45px 0 40px; }
+      .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      article { padding:22px; }
+      .intro { padding:20px 24px; }
+      .revision { padding:24px; }
+      nav a { flex:0 0 auto; }
+    }
+    @media print {
+      body { background:var(--surface); }
+      header { padding:15px 0; }
+      article,.intro,.revision { break-inside:avoid; box-shadow:none; }
+      nav { display:none; }
+    }
+  </style>
+  <!-- Shared controls: theme.js renders the switch and GitHub Star link; mottos.js fills the masthead. -->
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/brief-cards.css">
+  <link rel="stylesheet" href="../assets/switch.css">
+  <script defer src="../assets/mottos.js"></script>
+</head>
+<body>
+  <header class="site-mast"><div class="mast wrap"><a class="wordmark" href="../index.html">Diem</a><span class="mast-motto">Set the pace. Mind the team.</span></div></header>
+  <div class="edition-band"><div class="edition wrap"><div><p class="eyebrow">Current affairs</p><h1>9 December 2026</h1><p class="edition-meta">Wednesday · 10 stories</p></div><a class="quick" href="#revision-title">60-second revision ↓</a></div></div>
+  <main class="wrap">
+    <div class="tools"><h2>Topics</h2><nav aria-label="Jump to topics">
+      <a href="#nipah-response">Nipah response</a><a href="#northeast-funding">Northeast funding</a><a href="#german-state-vote">German state vote</a><a href="#port-investment">Port investment</a><a href="#china-prices">China prices</a><a href="#rail-capacity">Rail capacity</a><a href="#copra-prices">Copra prices</a><a href="#heritage-sites">Heritage sites</a><a href="#rupee-close">Rupee close</a><a href="#japan-factories">Japan factories</a>
+    </nav><p id="method">Use <strong>fact → stakeholders → why it matters → trade-off → practical conclusion</strong>. Distinguish a reported allegation from a finding; do not confuse an announced proposal with a completed outcome. Aim for a calm 30-45-second answer, not a memorised editorial.</p></div>
+    <section class="grid" aria-label="Today's major headlines">
+      <article id="nipah-response">
+        <p class="tag">01 / Public health</p>
+        <h2>Telangana reports negative tests for around 30 Nipah contacts</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Around 30 people tested after contact with Nipah patients in Telangana had negative results, state officials said. The wider investigation continued after four deaths in Jagtial district. More than 400 people were in quarantine, according to Reuters. The two figures refer to different groups and cannot be used to calculate an infection rate.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Officials released results for a subset of contacts while tracing continued.</dd>
+          <dt>Why it matters</dt><dd>Families need to know whom an update covers and when the next update is due.</dd>
+          <dt>India's stance</dt><dd>District teams and state health officials are coordinating follow-up in Telangana.</dd>
+          <dt>Competing viewpoints</dt><dd>Timely publication can reassure families, while drawing conclusions too early can give a misleading picture of the outbreak.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> How would you explain the difference between people tested and people under observation?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Contact tracing</span> <span class="chip">Public health</span> <span class="chip">Jagtial</span></p>
+        <p class="source">Sources: <a href="https://www.newindianexpress.com/states/telangana/2026/Dec/09/no-new-nipah-cases-in-telangana-around-30-contacts-test-negative">The New Indian Express, 9 Dec</a>; <a href="https://www.reuters.com/business/healthcare-pharmaceuticals/authorities-race-contain-spread-nipah-southern-india-2026-12-09/">Reuters, 9 Dec</a>.</p>
+      </article>
+      <article id="northeast-funding">
+        <p class="tag">02 / Regional development</p>
+        <h2>Cabinet clears five-year funding framework for the Northeast</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The cabinet approved continuing central development schemes for the eight northeastern states through 2030–31. Of the ₹30,000 crore envisaged, ₹20,000 crore is the initial allocation, part of which covers existing commitments. A further ₹10,000 crore may be considered in the third year depending on how funds are used.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Several infrastructure programmes will come together under PM-DevINE 2.0.</dd>
+          <dt>Why it matters</dt><dd>Existing commitments affect how much money is available for new work.</dd>
+          <dt>India's stance</dt><dd>The Centre funds the schemes, while communities experience the results through roads, schools and other services.</dd>
+          <dt>Competing viewpoints</dt><dd>Combining schemes can simplify approvals, but regional totals can obscure which districts receive funds.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which budget figure would you use to estimate the room for new projects?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">PM-DevINE</span> <span class="chip">Northeast</span> <span class="chip">Public finance</span></p>
+        <p class="source">Sources: <a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347422">PIB, 9 Dec</a>; <a href="https://www.hindustantimes.com/india-news/union-cabinet-clears-five-development-proposals-including-30-000-crore-for-northeast-101796823574209.html">Hindustan Times, 9 Dec</a>.</p>
+      </article>
+      <article id="german-state-vote">
+        <p class="tag">03 / Europe · Politics</p>
+        <h2>Germany debates minority protections after AfD takes a state premiership</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Germany faced the consequences of Tuesday’s election of Ulrich Siegmund as premier of Saxony-Anhalt. On Wednesday, Jewish groups and other community representatives voiced concern about how the incoming administration would use its powers. The state has a direct role in schools and policing, giving the regional result practical significance.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Siegmund’s election put the far-right AfD in charge of a German state government for the first time.</dd>
+          <dt>Why it matters</dt><dd>Changes in state administration can affect classrooms and public safety before national policy changes.</dd>
+          <dt>India's stance</dt><dd>Indian students and residents in Germany have a stake in how state authorities protect people from discrimination.</dd>
+          <dt>Competing viewpoints</dt><dd>AfD leaders described a mandate to govern, while minority groups called for scrutiny of the new administration’s decisions.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which state-level decision would provide evidence about how the new government intends to govern?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Federalism</span> <span class="chip">Minority rights</span> <span class="chip">Saxony-Anhalt</span></p>
+        <p class="source">Sources: <a href="https://apnews.com/article/63c1dbc6dbec88a96ea8d3eb9b52163e">Associated Press, 9 Dec</a>; <a href="https://www.reuters.com/world/germanys-afd-offers-meet-holocaust-survivor-who-said-partys-rise-was-beginning-2026-12-09/">Reuters, 9 Dec</a>.</p>
+      </article>
+      <article id="port-investment">
+        <p class="tag">04 / Maritime economy</p>
+        <h2>Cabinet approves ten years of funding for Sagarmala 2.0</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The cabinet approved an outlay of about ₹8,872 crore for Sagarmala 2.0 through 2035–36. The programme covers ports, industrial clusters, coastal communities and links that move goods inland. A port’s ability to handle more cargo will depend partly on the roads and railways that carry it beyond the terminal.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The government authorised the next phase of its port development programme.</dd>
+          <dt>Why it matters</dt><dd>A faster terminal can still leave exporters waiting if inland links are congested.</dd>
+          <dt>India's stance</dt><dd>Indian coastal states and the Centre share responsibility for turning approved projects into usable capacity.</dd>
+          <dt>Competing viewpoints</dt><dd>Investment can lower freight costs, while fishing communities have a stake in how shorelines and harbours change.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which journey time would show whether a port upgrade helped an exporter?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Sagarmala</span> <span class="chip">Port capacity</span> <span class="chip">Coastal livelihoods</span></p>
+        <p class="source">Sources: <a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347430">PIB, 9 Dec</a>; <a href="https://www.indiatoday.in/india/story/union-cabinet-approves-rs-8800-crore-sagarmala-20-project-to-boost-port-development-in-big-infra-push-3057647-2026-12-09">India Today, 9 Dec</a>.</p>
+      </article>
+      <article id="china-prices">
+        <p class="tag">05 / International economy</p>
+        <h2>China’s factory-gate inflation slows to 5.3% in November</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Chinese producers received 5.3% more for their products than a year earlier, down from October’s 5.7% annual increase. Consumer inflation also eased, to 0.6%. Wednesday’s release adds a price measure to Tuesday’s trade figures and shows why rising export values alone say little about what households pay.</p>
+        <dl>
+          <dt>What happened?</dt><dd>After the trade release covered on 8 December, China published November producer and consumer price indices.</dd>
+          <dt>Why it matters</dt><dd>The two indices track prices at different points between a factory and a household.</dd>
+          <dt>India's stance</dt><dd>Indian firms sourcing Chinese components need to distinguish factory prices from freight costs and exchange-rate changes.</dd>
+          <dt>Competing viewpoints</dt><dd>Slower price growth can ease cost pressures, but it can also accompany weaker demand.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Why might a manufacturer and a household describe the same month differently?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Producer prices</span> <span class="chip">Consumer prices</span> <span class="chip">Trade data</span></p>
+        <p class="source">Source: <a href="https://www.aol.com/articles/chinas-producer-price-inflation-eases-014255000.html">Reuters, 9 Dec</a>.</p>
+      </article>
+      <article id="rail-capacity">
+        <p class="tag">06 / Infrastructure</p>
+        <h2>Gumani–Malda Town rail plan clears cabinet committee</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> A ₹5,451 crore project will add third and fourth lines on the Gumani–Malda Town section and includes a new bridge across the Ganga. The 59-km project spans West Bengal and Jharkhand. Its planned completion in 2029–30 makes the cabinet decision a starting point for construction and procurement.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The economic affairs committee approved additional tracks on the existing corridor.</dd>
+          <dt>Why it matters</dt><dd>More tracks can allow passenger services and freight to share a busy route with fewer delays.</dd>
+          <dt>India's stance</dt><dd>The corridor carries commodities including cement, foodgrains and fertilisers.</dd>
+          <dt>Competing viewpoints</dt><dd>Extra capacity can improve reliability, while the bridge and approaches require funding and careful construction planning.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which timetable or freight measure would you compare before and after opening?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Rail freight</span> <span class="chip">Ganga bridge</span> <span class="chip">Track capacity</span></p>
+        <p class="source">Sources: <a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347441">PIB, 9 Dec</a>; <a href="https://www.hindustantimes.com/india-news/union-cabinet-clears-five-development-proposals-including-30-000-crore-for-northeast-101796823574209.html">Hindustan Times, 9 Dec</a>.</p>
+      </article>
+      <article id="copra-prices">
+        <p class="tag">07 / Agriculture</p>
+        <h2>India sets higher support prices for copra for 2027</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The government set the 2027 minimum support price for milling copra at ₹12,428 per quintal and for ball copra at ₹12,917. The two rates cover different products. A grower’s realised price will depend on quality, access to procurement and what local buyers offer when the crop is sold.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The approved rates rise by ₹401 and ₹417 per quintal respectively.</dd>
+          <dt>Why it matters</dt><dd>A published floor is most useful when growers can reach a buyer who honours it.</dd>
+          <dt>India's stance</dt><dd>NAFED and the National Cooperative Consumers’ Federation are the central procurement agencies.</dd>
+          <dt>Competing viewpoints</dt><dd>A higher floor can support farm income, while procurement agencies must manage purchases and storage.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What would you ask a grower before estimating the benefit of the increase?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Copra</span> <span class="chip">Procurement</span> <span class="chip">Support prices</span></p>
+        <p class="source">Sources: <a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347448">PIB, 9 Dec</a>; <a href="https://www.hindustantimes.com/india-news/union-cabinet-clears-five-development-proposals-including-30-000-crore-for-northeast-101796823574209.html">Hindustan Times, 9 Dec</a>.</p>
+      </article>
+      <article id="heritage-sites">
+        <p class="tag">08 / Culture and policy</p>
+        <h2>Cabinet adopts policy for private partnerships at heritage sites</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> A new national policy aims to attract private investment in visitor services at heritage sites. Partners can operate amenities under concession agreements, while government retains responsibility for conservation and regulation. The practical question for visitors is how those contracts handle ticketing, access and the protection of fragile sites.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The cabinet approved a framework for heritage public-private partnerships.</dd>
+          <dt>Why it matters</dt><dd>Visitor services can generate revenue, but damage to a protected site can be irreversible.</dd>
+          <dt>India's stance</dt><dd>The Archaeological Survey of India will have a dedicated investment cell.</dd>
+          <dt>Competing viewpoints</dt><dd>Private operators can improve amenities, while public oversight must protect access and conservation standards.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What condition would you put into a visitor-services contract at a monument?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Heritage</span> <span class="chip">Conservation</span> <span class="chip">Concessions</span></p>
+        <p class="source">Sources: <a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347434">PIB, 9 Dec</a>; <a href="https://www.hindustantimes.com/india-news/union-cabinet-clears-five-development-proposals-including-30-000-crore-for-northeast-101796823574209.html">Hindustan Times, 9 Dec</a>.</p>
+      </article>
+      <article id="rupee-close">
+        <p class="tag">09 / Financial markets</p>
+        <h2>Rupee closes at 92.53 per dollar ahead of US rate decision</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The Indian rupee finished Wednesday at 92.53 per US dollar, close to the previous session’s 92.5350. Traders described dollar sales earlier in the day and offsetting flows later. The closing rate records the Indian session before the US Federal Reserve’s scheduled announcement, which investors were still awaiting.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The rupee ended nearly flat despite movement during the session.</dd>
+          <dt>Why it matters</dt><dd>A closing price can hide changes in demand for dollars during the day.</dd>
+          <dt>India's stance</dt><dd>Indian importers, exporters and borrowers face different costs when the rupee moves.</dd>
+          <dt>Competing viewpoints</dt><dd>Currency stability helps planning, but a quiet close alone gives little evidence about future volatility.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Why would an importer look beyond the day’s closing rate?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Rupee</span> <span class="chip">Dollar flows</span> <span class="chip">Exchange rates</span></p>
+        <p class="source">Source: <a href="https://www.brecorder.com/news/amp/40452806">Reuters, 9 Dec</a>.</p>
+      </article>
+      <article id="japan-factories">
+        <p class="tag">10 / Industry</p>
+        <h2>Japanese manufacturers report weaker confidence in December</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The Reuters Tankan survey’s manufacturing index fell from +27 to +23 after November’s five-year high. Respondents described pressure from input and financing costs, while semiconductor demand supported some businesses. The positive reading means optimists still outnumber pessimists even though the gap between them has narrowed.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Manufacturing sentiment eased while the non-manufacturing index held at +35.</dd>
+          <dt>Why it matters</dt><dd>A survey can show mounting pressure before firms report earnings or investment decisions.</dd>
+          <dt>India's stance</dt><dd>Indian suppliers dealing with Japanese manufacturers can compare orders with the survey’s sector-level findings.</dd>
+          <dt>Competing viewpoints</dt><dd>The overall index makes trends easy to follow, while variation between sectors matters for individual suppliers.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Does a positive but falling index mean most firms are pessimistic?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Reuters Tankan</span> <span class="chip">Input costs</span> <span class="chip">Semiconductors</span></p>
+        <p class="source">Source: <a href="https://www.reuters.com/markets/asia/japan-manufacturers-confidence-eases-five-year-high-december-2026-12-09/">Reuters, 9 Dec</a>.</p>
+      </article>
+    </section>
+
+    <section class="revision" aria-labelledby="revision-title">
+      <h2 id="revision-title">60-second revision: three useful connections</h2>
+      <ol>
+        <li><strong>Compared with 8 December:</strong> Yesterday’s Chinese trade figures showed export values rising, while today’s separate price release showed slower annual inflation at factories and in shops.</li>
+        <li><strong>Following a shipment:</strong> The Gumani–Malda rail plan and Sagarmala both address freight delays, so a useful test is the time cargo takes from producer to port.</li>
+        <li><strong>Following public money:</strong> Compare the Northeast programme’s conditional funding with the heritage policy’s proposed private investment before counting either as money spent.</li>
+      </ol>
+    </section>
+  <div class="endlinks" role="navigation" aria-label="Edition navigation"><a rel="prev" href="08december2026.html">← 8 December</a><a class="archive-link" href="../index.html#archive">Archive</a></div>
+  </main>
+
+  <footer>
+    <div class="wrap">Prepared for Group Discussion, Lecturette and Personal Interview on 9 December 2026. Summaries and viewpoints are original study notes, not reproductions of linked reporting. Follow source updates before quoting figures; political accusations and sabotage attributions remain attributed claims.</div>
+  </footer>
+</body>
+</html>
