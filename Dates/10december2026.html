@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="10 December 2026 current affairs brief: facts, relevance, competing viewpoints, and discussion cues.">
+  <title>10 December 2026 | Current Affairs Brief</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 var(--sans);
+    }
+    a { color:var(--green); text-underline-offset: 3px; }
+    a:focus-visible { outline:3px solid var(--saffron); outline-offset:3px; }
+    .wrap { width: min(1100px, calc(100% - 20px)); margin: auto; }
+    header {
+      background: var(--navy);
+      color:var(--on-band);
+      border-bottom: 6px solid var(--saffron);
+      padding: 28px 0 24px;
+    }
+    .eyebrow {
+      margin:0 0 8px;
+      color:var(--band-muted);
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    h1 {
+      margin:0;
+      font:700 clamp(2rem,7vw,4.3rem)/1.08 var(--serif);
+    }
+    header p:last-child {
+      max-width:780px;
+      margin:16px 0 0;
+      color:var(--band-muted);
+      font-size:0.98rem;
+    }
+    main { padding:20px 0 48px; }
+    .home-link {
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      margin:0 0 18px;
+      padding:10px 16px;
+      border-radius:999px;
+      background:var(--navy);
+      color:var(--on-band);
+      font-size:.92rem;
+      font-weight:700;
+      text-decoration:none;
+    }
+    .home-link:hover { background:var(--band); }
+    .intro {
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-left:5px solid var(--green);
+      padding:18px 16px;
+      margin-bottom:18px;
+    }
+    .intro h2 { margin:0 0 8px; font-size:1.1rem; }
+    .intro p { margin:0 0 9px; }
+    .intro p:last-child { margin-bottom:0; }
+    nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin:0 0 18px;
+    }
+    nav a {
+      flex:1 1 calc(50% - 8px);
+      min-width:120px;
+      background:var(--wash);
+      padding:8px 12px;
+      border-radius:20px;
+      font-size:.87rem;
+      font-weight:650;
+      text-decoration:none;
+      text-align:center;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    article {
+      display:flex;
+      flex-direction:column;
+      min-width:0;
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-top:4px solid var(--green);
+      border-radius:5px;
+      padding:18px;
+      box-shadow:0 3px 14px color-mix(in srgb, var(--ink) 5%, transparent);
+    }
+    .tag {
+      margin:0 0 9px;
+      color:var(--green);
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.1em;
+      text-transform:uppercase;
+    }
+    h2 {
+      margin:0 0 12px;
+      font:700 clamp(1.35rem,4vw,1.7rem)/1.25 var(--serif);
+    }
+    .summary {
+      margin:0;
+      padding:12px 14px;
+      background:var(--wash);
+      border-radius:4px;
+    }
+    .label { color:var(--navy); font-weight:750; }
+    dl { margin:13px 0; }
+    dt { font-weight:800; color:var(--navy); margin-top:12px; }
+    dd { margin:2px 0 0; color:var(--muted); }
+    .cue {
+      margin:auto 0 12px;
+      padding:12px 14px;
+      background:var(--cue-wash);
+      border-left:3px solid var(--saffron);
+    }
+    .source { margin:0; font-size:.85rem; overflow-wrap:anywhere; }
+    .explore { margin:0 0 10px; font-size:.85rem; color:var(--muted); }
+    .explore strong { color:var(--navy); }
+    .chip {
+      display:inline-block;
+      margin:4px 6px 0 0;
+      padding:3px 10px;
+      background:var(--wash);
+      border:1px solid var(--line);
+      border-radius:999px;
+      font-size:.78rem;
+      font-weight:650;
+      color:var(--green);
+    }
+    .revision {
+      margin-top:26px;
+      background:var(--navy);
+      color:var(--on-band);
+      padding:20px 18px;
+      border-radius:5px;
+    }
+    .revision h2 { margin-bottom:9px; }
+    .revision ol { margin:0; padding-left:23px; }
+    .revision li { margin:5px 0; }
+    footer {
+      border-top:1px solid var(--line);
+      padding:18px 0 28px;
+      color:var(--muted);
+      font-size:.85rem;
+    }
+    @media (min-width: 760px) {
+      .wrap { width:min(1100px,calc(100% - 36px)); }
+      header { padding:45px 0 40px; }
+      .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      article { padding:22px; }
+      .intro { padding:20px 24px; }
+      .revision { padding:24px; }
+      nav a { flex:0 0 auto; }
+    }
+    @media print {
+      body { background:var(--surface); }
+      header { padding:15px 0; }
+      article,.intro,.revision { break-inside:avoid; box-shadow:none; }
+      nav { display:none; }
+    }
+  </style>
+  <!-- Shared controls: theme.js renders the switch and GitHub Star link; mottos.js fills the masthead. -->
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/brief-cards.css">
+  <link rel="stylesheet" href="../assets/switch.css">
+  <script defer src="../assets/mottos.js"></script>
+</head>
+<body>
+  <header class="site-mast"><div class="mast wrap"><a class="wordmark" href="../index.html">Diem</a><span class="mast-motto">Set the pace. Mind the team.</span></div></header>
+  <div class="edition-band"><div class="edition wrap"><div><p class="eyebrow">Current affairs</p><h1>10 December 2026</h1><p class="edition-meta">Thursday · 10 stories</p></div><a class="quick" href="#revision-title">60-second revision ↓</a></div></div>
+  <main class="wrap">
+    <div class="tools"><h2>Topics</h2><nav aria-label="Jump to topics">
+      <a href="#state-votes">State votes</a><a href="#ganges-talks">Ganges talks</a><a href="#high-seas">High seas</a><a href="#us-interest-rates">US interest rates</a><a href="#eu-budget">EU budget</a><a href="#indias-trade">India’s trade</a><a href="#rupee-close">Rupee close</a><a href="#family-mediation">Family mediation</a><a href="#mineral-exploration">Mineral exploration</a><a href="#eu-transport-rules">EU transport rules</a>
+    </nav><p id="method">Use <strong>fact → stakeholders → why it matters → trade-off → practical conclusion</strong>. Distinguish a reported allegation from a finding; do not confuse an announced proposal with a completed outcome. Aim for a calm 30-45-second answer, not a memorised editorial.</p></div>
+    <section class="grid" aria-label="Today's major headlines">
+      <article id="state-votes">
+        <p class="tag">01 / India · Constitution</p>
+        <h2>Thirteen states ratify representation amendment as Kerala votes against it</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Thirteen assemblies had approved the constitutional amendment linking delimitation and women’s representation, PTI reported on Thursday evening. Kerala voted against ratification. The threshold is 14 states. The next step to watch is a recorded affirmative vote, followed separately by presidential assent. Neither follows automatically from a scheduled sitting.</p>
+        <dl>
+          <dt>What happened?</dt><dd>PTI’s evening count placed the bill one state short of the threshold. Kerala became the first assembly to reject it.</dd>
+          <dt>Why it matters</dt><dd>The votes determine whether this constitutional change can advance to the President.</dd>
+          <dt>India's stance</dt><dd>The debate concerns both representation for women and how parliamentary seats will be distributed.</dd>
+          <dt>Competing viewpoints</dt><dd>Supporters emphasise access to elected office. Critics in Kerala question how redrawing seats would affect states’ relative influence.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which records would establish that the amendment had passed each remaining step?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Ratification</span> <span class="chip">Delimitation</span> <span class="chip">Federalism</span></p>
+        <p class="source">Sources: <a href="https://www.theweek.in/wire-updates/national/2026/12/10/13-down-one-to-go-women-s-quota-bill-nears-presidential-assent.amp.html">PTI, 10 Dec</a>; <a href="https://indianexpress.com/article/india/keralam-assembly-passes-resolution-rejecting-centres-delimitation-bill-10999793/">The Indian Express, 10 Dec</a>.</p>
+      </article>
+      <article id="ganges-talks">
+        <p class="tag">02 / South Asia · Water</p>
+        <h2>Bangladesh says contacts with India continue as Ganges treaty nears expiry</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Bangladesh’s state minister for foreign affairs said the two governments remained in contact ahead of the 12 December expiry of the 1996 treaty. The pact governs dry-season sharing at Farakka. Dhaka expressed hope for negotiations. Its statement did not announce an extension, a new allocation or a jointly agreed text.</p>
+        <dl>
+          <dt>What happened?</dt><dd>On Thursday, Shama Obaed Islam described ongoing contact through water and foreign ministries.</dd>
+          <dt>Why it matters</dt><dd>Dry-season flows affect irrigation, drinking water and salinity downstream.</dd>
+          <dt>India's stance</dt><dd>India has upstream water needs and must also manage its relationship with a downstream neighbour.</dd>
+          <dt>Competing viewpoints</dt><dd>An extension could provide continuity. Negotiating new terms could address changed needs but takes time.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What evidence would distinguish diplomatic contact from an agreement farmers can plan around?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Farakka</span> <span class="chip">Dry season</span> <span class="chip">Water sharing</span></p>
+        <p class="source">Sources: <a href="https://www.bssnews.net/news/455455">BSS, 10 Dec</a>; <a href="https://www.reuters.com/world/india/india-bangladesh-face-fresh-diplomatic-challenge-water-treaty-set-expire-2026-12-08/">Reuters, 8 Dec</a>.</p>
+      </article>
+      <article id="high-seas">
+        <p class="tag">03 / Environment · Diplomacy</p>
+        <h2>Cabinet approves India’s ratification of the High Seas Treaty</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The Union Cabinet approved ratification of the biodiversity agreement covering areas beyond national jurisdiction. It provides a framework for protecting marine ecosystems where no country has sole authority. Thursday’s announcement records India’s domestic decision. The international treaty depositary is the place to verify the subsequent formal step.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The earth sciences ministry announced the cabinet decision on the BBNJ agreement.</dd>
+          <dt>Why it matters</dt><dd>Marine habitats cross borders, while enforcement and research capacity remain uneven.</dd>
+          <dt>India's stance</dt><dd>Indian scientists and policymakers have an interest in access to marine research and a voice in conservation decisions.</dd>
+          <dt>Competing viewpoints</dt><dd>Shared safeguards can protect ecosystems, while implementation raises questions about capacity, costs and access to benefits.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What problem arises when a species moves beyond a country’s waters?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">High seas</span> <span class="chip">Marine biodiversity</span> <span class="chip">Ocean governance</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874&amp;lang=1&amp;reg=3">PIB, 10 Dec</a>.</p>
+      </article>
+      <article id="us-interest-rates">
+        <p class="tag">04 / Economy · Monetary policy</p>
+        <h2>US Fed raises its policy rate by a quarter point</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The Federal Reserve raised its target range to 4%–4.25% in a unanimous decision released after Wednesday’s Indian market close. Officials pointed to inflation still above their goal. The rate increase took effect as a policy decision, while projections for the following year remained individual forecasts.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The decision awaited in the 9 December brief was announced overnight in India.</dd>
+          <dt>Why it matters</dt><dd>US borrowing costs influence bond yields and the price of dollar funding overseas.</dd>
+          <dt>India's stance</dt><dd>Indian businesses with dollar liabilities can face different financing costs even if their rupee borrowing rate stays steady.</dd>
+          <dt>Competing viewpoints</dt><dd>Tighter policy can restrain inflation, while higher borrowing costs can weigh on investment.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Why should a borrower distinguish the announced rate from a policymaker’s forecast?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Federal Reserve</span> <span class="chip">Dollar funding</span> <span class="chip">Inflation</span></p>
+        <p class="source">Sources: <a href="https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/">Reuters, 9 Dec</a>; <a href="https://www.wsj.com/pro/central-banking/fed-chairman-kevin-warshs-postmeeting-press-conference-a06cfb90">The Wall Street Journal, 9 Dec</a>.</p>
+      </article>
+      <article id="eu-budget">
+        <p class="tag">05 / Europe · Public finance</p>
+        <h2>EU puts off long-term budget talks and a decision on Ukraine financing</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> EU leaders moved planned talks on the 2028–34 budget into January after Spain’s caretaker government said it could not agree a deal in December. The delay also affects discussion of Ukraine’s financing for 2027. A postponement changes when Kyiv can plan around a decision without by itself cancelling support.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Spain’s position disrupted the planned December timetable for reaching agreement.</dd>
+          <dt>Why it matters</dt><dd>A government preparing next year’s budget needs to know when external financing will arrive.</dd>
+          <dt>India's stance</dt><dd>For India, the episode illustrates how EU-wide commitments depend on consent from member governments.</dd>
+          <dt>Competing viewpoints</dt><dd>Waiting allows governments to secure mandates, but uncertainty makes planning harder for recipients.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What would a finance ministry need beyond a political promise of future support?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">EU budget</span> <span class="chip">Ukraine</span> <span class="chip">Unanimity</span></p>
+        <p class="source">Sources: <a href="https://www.reuters.com/world/eu-postpones-clash-over-2028-2034-budget-until-jan-spain-unable-negotiate-2026-12-10/">Reuters, 10 Dec</a>; <a href="https://www.washingtonpost.com/world/2026/12/10/eu-abruptly-delays-decision-budget-ukraine-funding/">The Washington Post, 10 Dec</a>.</p>
+      </article>
+      <article id="indias-trade">
+        <p class="tag">06 / Economy · Trade</p>
+        <h2>Services surplus cushions India’s July–September trade deficit</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> NITI Aayog’s quarterly review put combined goods and services exports at $245.3 billion for July through September. India earned a $53.4 billion services surplus, helping narrow the overall trade deficit to about $36 billion from $37.2 billion a year earlier. These are quarterly figures published in December.</p>
+        <dl>
+          <dt>What happened?</dt><dd>NITI Aayog released its tenth Trade Watch Quarterly on Thursday.</dd>
+          <dt>Why it matters</dt><dd>Looking only at goods leaves out a major source of India’s export earnings.</dd>
+          <dt>India's stance</dt><dd>The split helps explain how India can run a large merchandise deficit alongside a smaller overall trade gap.</dd>
+          <dt>Competing viewpoints</dt><dd>Overall figures show the external balance, while sector figures reveal which exporters gained and which faced pressure.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> How can exports rise strongly while a country still records a trade deficit?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Services exports</span> <span class="chip">Trade balance</span> <span class="chip">Merchandise</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347893&amp;lang=1&amp;reg=3">PIB, 10 Dec</a>.</p>
+      </article>
+      <article id="rupee-close">
+        <p class="tag">07 / Markets · Currency</p>
+        <h2>Rupee ends at 92.765 per dollar as banks buy dollars</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The rupee weakened from Wednesday’s 92.53 close to 92.765 per US dollar on Thursday. Traders described sustained purchases by a state-run bank. That observation prompted speculation about Reserve Bank activity, but the identity of a bank placing orders does not establish who ultimately wanted the dollars.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The first Indian session following the Fed decision ended with a weaker rupee.</dd>
+          <dt>Why it matters</dt><dd>Distinguishing observed orders from inferred motives matters when explaining a currency move.</dd>
+          <dt>India's stance</dt><dd>Dollar costs affect Indian importers, while exporters receive rupees when they convert foreign receipts.</dd>
+          <dt>Competing viewpoints</dt><dd>Some traders saw possible reserve rebuilding. Client flows can also move the market.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which part of the market account is an observed price and which is an interpretation?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Exchange rate</span> <span class="chip">Bank flows</span> <span class="chip">Reserves</span></p>
+        <p class="source">Source: <a href="https://www.reuters.com/world/india/rupee-buoyed-by-flows-retreat-us-yields-despite-hawkish-fed-2026-12-10/">Reuters, 10 Dec</a>.</p>
+      </article>
+      <article id="family-mediation">
+        <p class="tag">08 / India · Justice</p>
+        <h2>India launches online mediation portal for cross-border parental disputes</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The women and child development ministry launched MAITRI, an online route to mediation for families affected by cross-border parental disputes. Parents in different countries can face complicated travel and jurisdictional questions. The portal offers a way to begin mediation, while the outcome depends on the circumstances of each child and family.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The ministry opened the online mediation process on Thursday.</dd>
+          <dt>Why it matters</dt><dd>Distance can make it difficult for separated parents to participate in the same proceedings.</dd>
+          <dt>India's stance</dt><dd>India’s ministry puts the child’s interests at the centre of the process.</dd>
+          <dt>Competing viewpoints</dt><dd>Online access may reduce travel burdens, while families still need privacy and a fair opportunity to participate.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What would make participation accessible and safe for a parent living abroad?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Mediation</span> <span class="chip">Child welfare</span> <span class="chip">Jurisdiction</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347868&amp;lang=1&amp;reg=3">PIB, 10 Dec</a>.</p>
+      </article>
+      <article id="mineral-exploration">
+        <p class="tag">09 / Science · Resources</p>
+        <h2>India launches a national programme to preserve geological drill cores</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The mines ministry launched a national core repository programme alongside focused exploration in promising mineral belts. Drill cores preserve a physical record of rock below the surface. Keeping samples available for later examination lets geologists revisit earlier work as research methods and the minerals being sought change.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The minister of state for mines announced both initiatives at a national exploration conference.</dd>
+          <dt>Why it matters</dt><dd>An archived sample can help researchers test a geological interpretation before commissioning more drilling.</dd>
+          <dt>India's stance</dt><dd>Better geological records can inform exploration decisions in India without treating a promising sample as a proven reserve.</dd>
+          <dt>Competing viewpoints</dt><dd>Central storage can widen access, while useful samples need reliable labels, location records and long-term care.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What information must accompany a sample for another geologist to use it years later?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Drill cores</span> <span class="chip">Geology</span> <span class="chip">Exploration</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347881&amp;lang=1&amp;reg=3">PIB, 10 Dec</a>.</p>
+      </article>
+      <article id="eu-transport-rules">
+        <p class="tag">10 / Europe · Institutions</p>
+        <h2>EU negotiators reach provisional agreement on cross-border military transport rules</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> EU Council and Parliament negotiators agreed on draft common administrative procedures for military transport across national borders. The accord concerns how governments process requests and share documentation. Its provisional status matters because negotiators reaching agreement and the institutions formally adopting the rules are separate stages.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Negotiators reached a common text covering national transport permissions.</dd>
+          <dt>Why it matters</dt><dd>Different national procedures complicate coordination across an integrated European transport network.</dd>
+          <dt>India's stance</dt><dd>Indian observers can compare how a regional institution sets common rules while national governments retain authority.</dd>
+          <dt>Competing viewpoints</dt><dd>Common procedures can reduce delays, while national oversight protects each state’s control of its transport network.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Who still has to act before a provisional European agreement becomes law?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">EU Council</span> <span class="chip">Transport law</span> <span class="chip">National authority</span></p>
+        <p class="source">Source: <a href="https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/">Reuters, 10 Dec</a>.</p>
+      </article>
+    </section>
+
+    <section class="revision" aria-labelledby="revision-title">
+      <h2 id="revision-title">60-second revision: three useful connections</h2>
+      <ol>
+        <li><strong>Compared with 9 December:</strong> The Fed decision that Indian currency traders awaited yesterday arrived overnight, and the rupee finished the next session at 92.765 per dollar.</li>
+        <li><strong>Checking the legal record:</strong> For India’s amendment, look for assembly votes and presidential assent. For the High Seas Treaty, distinguish cabinet approval from deposit of the ratification instrument.</li>
+        <li><strong>Planning under uncertainty:</strong> Farmers anticipating dry-season Ganges flows and officials budgeting for Ukraine both need to know what the parties have actually agreed and when it will take effect.</li>
+      </ol>
+    </section>
+  <div class="endlinks" role="navigation" aria-label="Edition navigation"><a rel="prev" href="09december2026.html">← 9 December</a><a class="archive-link" href="../index.html#archive">Archive</a></div>
+  </main>
+
+  <footer>
+    <div class="wrap">Prepared for Group Discussion, Lecturette and Personal Interview on 10 December 2026. Summaries and viewpoints are original study notes, not reproductions of linked reporting. Follow source updates before quoting figures; political accusations and sabotage attributions remain attributed claims.</div>
+  </footer>
+</body>
+</html>
