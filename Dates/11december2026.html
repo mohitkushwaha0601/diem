@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="11 December 2026 current affairs brief: facts, relevance, competing viewpoints, and discussion cues.">
+  <title>11 December 2026 | Current Affairs Brief</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 var(--sans);
+    }
+    a { color:var(--green); text-underline-offset: 3px; }
+    a:focus-visible { outline:3px solid var(--saffron); outline-offset:3px; }
+    .wrap { width: min(1100px, calc(100% - 20px)); margin: auto; }
+    header {
+      background: var(--navy);
+      color:var(--on-band);
+      border-bottom: 6px solid var(--saffron);
+      padding: 28px 0 24px;
+    }
+    .eyebrow {
+      margin:0 0 8px;
+      color:var(--band-muted);
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    h1 {
+      margin:0;
+      font:700 clamp(2rem,7vw,4.3rem)/1.08 var(--serif);
+    }
+    header p:last-child {
+      max-width:780px;
+      margin:16px 0 0;
+      color:var(--band-muted);
+      font-size:0.98rem;
+    }
+    main { padding:20px 0 48px; }
+    .home-link {
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      margin:0 0 18px;
+      padding:10px 16px;
+      border-radius:999px;
+      background:var(--navy);
+      color:var(--on-band);
+      font-size:.92rem;
+      font-weight:700;
+      text-decoration:none;
+    }
+    .home-link:hover { background:var(--band); }
+    .intro {
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-left:5px solid var(--green);
+      padding:18px 16px;
+      margin-bottom:18px;
+    }
+    .intro h2 { margin:0 0 8px; font-size:1.1rem; }
+    .intro p { margin:0 0 9px; }
+    .intro p:last-child { margin-bottom:0; }
+    nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin:0 0 18px;
+    }
+    nav a {
+      flex:1 1 calc(50% - 8px);
+      min-width:120px;
+      background:var(--wash);
+      padding:8px 12px;
+      border-radius:20px;
+      font-size:.87rem;
+      font-weight:650;
+      text-decoration:none;
+      text-align:center;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    article {
+      display:flex;
+      flex-direction:column;
+      min-width:0;
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-top:4px solid var(--green);
+      border-radius:5px;
+      padding:18px;
+      box-shadow:0 3px 14px color-mix(in srgb, var(--ink) 5%, transparent);
+    }
+    .tag {
+      margin:0 0 9px;
+      color:var(--green);
+      font-size:.72rem;
+      font-weight:800;
+      letter-spacing:.1em;
+      text-transform:uppercase;
+    }
+    h2 {
+      margin:0 0 12px;
+      font:700 clamp(1.35rem,4vw,1.7rem)/1.25 var(--serif);
+    }
+    .summary {
+      margin:0;
+      padding:12px 14px;
+      background:var(--wash);
+      border-radius:4px;
+    }
+    .label { color:var(--navy); font-weight:750; }
+    dl { margin:13px 0; }
+    dt { font-weight:800; color:var(--navy); margin-top:12px; }
+    dd { margin:2px 0 0; color:var(--muted); }
+    .cue {
+      margin:auto 0 12px;
+      padding:12px 14px;
+      background:var(--cue-wash);
+      border-left:3px solid var(--saffron);
+    }
+    .source { margin:0; font-size:.85rem; overflow-wrap:anywhere; }
+    .explore { margin:0 0 10px; font-size:.85rem; color:var(--muted); }
+    .explore strong { color:var(--navy); }
+    .chip {
+      display:inline-block;
+      margin:4px 6px 0 0;
+      padding:3px 10px;
+      background:var(--wash);
+      border:1px solid var(--line);
+      border-radius:999px;
+      font-size:.78rem;
+      font-weight:650;
+      color:var(--green);
+    }
+    .revision {
+      margin-top:26px;
+      background:var(--navy);
+      color:var(--on-band);
+      padding:20px 18px;
+      border-radius:5px;
+    }
+    .revision h2 { margin-bottom:9px; }
+    .revision ol { margin:0; padding-left:23px; }
+    .revision li { margin:5px 0; }
+    footer {
+      border-top:1px solid var(--line);
+      padding:18px 0 28px;
+      color:var(--muted);
+      font-size:.85rem;
+    }
+    @media (min-width: 760px) {
+      .wrap { width:min(1100px,calc(100% - 36px)); }
+      header { padding:45px 0 40px; }
+      .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      article { padding:22px; }
+      .intro { padding:20px 24px; }
+      .revision { padding:24px; }
+      nav a { flex:0 0 auto; }
+    }
+    @media print {
+      body { background:var(--surface); }
+      header { padding:15px 0; }
+      article,.intro,.revision { break-inside:avoid; box-shadow:none; }
+      nav { display:none; }
+    }
+  </style>
+  <!-- Shared controls: theme.js renders the switch and GitHub Star link; mottos.js fills the masthead. -->
+  <link rel="stylesheet" href="../assets/theme.css">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/brief-cards.css">
+  <link rel="stylesheet" href="../assets/switch.css">
+  <script defer src="../assets/mottos.js"></script>
+</head>
+<body>
+  <header class="site-mast"><div class="mast wrap"><a class="wordmark" href="../index.html">Diem</a><span class="mast-motto">Set the pace. Mind the team.</span></div></header>
+  <div class="edition-band"><div class="edition wrap"><div><p class="eyebrow">Current affairs</p><h1>11 December 2026</h1><p class="edition-meta">Friday · 10 stories</p></div><a class="quick" href="#revision-title">60-second revision ↓</a></div></div>
+  <main class="wrap">
+    <div class="tools"><h2>Topics</h2><nav aria-label="Jump to topics">
+      <a href="#prague-partnership">Prague partnership</a><a href="#israels-government">Israel’s government</a><a href="#development-loans">Development loans</a><a href="#delhi-resolution">Delhi resolution</a><a href="#uk-output">UK output</a><a href="#rupee-recovery">Rupee recovery</a><a href="#world-chess-title">World chess title</a><a href="#delhi-air">Delhi air</a><a href="#railway-housing">Railway housing</a><a href="#handicraft-awards">Handicraft awards</a>
+    </nav><p id="method">Use <strong>fact → stakeholders → why it matters → trade-off → practical conclusion</strong>. Distinguish a reported allegation from a finding; do not confuse an announced proposal with a completed outcome. Aim for a calm 30-45-second answer, not a memorised editorial.</p></div>
+    <section class="grid" aria-label="Today's major headlines">
+      <article id="prague-partnership">
+        <p class="tag">01 / Diplomacy · Trade</p>
+        <h2>India and Czech Republic elevate ties and aim to double trade by 2030</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Narendra Modi and Andrej Babiš agreed in Prague to broaden an innovation partnership into a strategic partnership. Their joint statement puts current annual bilateral trade at roughly $4 billion and sets a goal of at least doubling it by 2030. Future customs and services data will show whether trade follows that ambition.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The prime ministers announced the broader relationship during the first visit by an Indian prime minister to the Czech Republic since its establishment in 1993.</dd>
+          <dt>Why it matters</dt><dd>Czech industrial firms and Indian buyers will have to turn the announcement into orders, investment and long-term supply relationships.</dd>
+          <dt>India's stance</dt><dd>India gains a partner in Central Europe with strengths in engineering and manufacturing.</dd>
+          <dt>Competing viewpoints</dt><dd>A target gives businesses a benchmark, while market access, financing and demand determine whether firms can meet it.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which figures would you track each year to test progress towards the 2030 target?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Bilateral trade</span> <span class="chip">Prague</span> <span class="chip">Industrial cooperation</span></p>
+        <p class="source">Sources: <a href="https://www.pmindia.gov.in/en/news_updates/india-czech-republic-joint-statement/?comment=disable">Joint statement, 11 Dec</a>; <a href="https://timesofindia.indiatimes.com/india/strategic-partnership-to-defence-ties-key-outcomes-of-pm-modis-czech-republic-visit/articleshow/136644062.cms">The Times of India, 11 Dec</a>.</p>
+      </article>
+      <article id="israels-government">
+        <p class="tag">02 / West Asia · Politics</p>
+        <h2>Eisenkot takes office as Israel’s new prime minister</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> On his first full day as premier, Gadi Eisenkot met Benjamin Netanyahu following Thursday’s parliamentary vote. The transition settled who leads Israel but left disagreements inside the incoming minority coalition, including over military service. India’s prime minister congratulated Eisenkot on Friday.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Eisenkot began the transfer of responsibilities from Netanyahu and publicly addressed the burden of military service.</dd>
+          <dt>Why it matters</dt><dd>A minority government must find support beyond its core coalition to sustain contested decisions.</dd>
+          <dt>India's stance</dt><dd>India maintains diplomatic relations with Israel and has an interest in regional stability and continuity of cooperation.</dd>
+          <dt>Competing viewpoints</dt><dd>Supporters of broader service obligations invoke equal treatment, while religious parties seek exemptions for seminary students.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Why can a parliamentary vote settle the leadership question while leaving a policy dispute open?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Knesset</span> <span class="chip">Minority government</span> <span class="chip">Conscription</span></p>
+        <p class="source">Sources: <a href="https://www.reuters.com/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/">Reuters, 11 Dec</a>; <a href="https://indianexpress.com/article/world/israels-2026-election-result-world-reacts-eisenkot-israel-vs-netanyahu-prime-minister-trump-modi-11000827/">The Indian Express, 11 Dec</a>.</p>
+      </article>
+      <article id="development-loans">
+        <p class="tag">03 / India · Public finance</p>
+        <h2>India and ADB sign $366.1 million in loans for three states</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> India and the Asian Development Bank signed three agreements. Karnataka’s higher education project accounts for $183.53 million, Nagaland’s urban infrastructure project for $92.1 million and Sikkim’s district roads project for $90.47 million. The signatures establish financing. Procurement, construction and delivery still have to follow in the respective states.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The finance ministry announced all three loan signatures on Friday.</dd>
+          <dt>Why it matters</dt><dd>A loan total tells readers about financing, while each project needs a different measure of success.</dd>
+          <dt>India's stance</dt><dd>Graduate employment, reliable urban services and road access are distinct outcomes for the three states.</dd>
+          <dt>Competing viewpoints</dt><dd>External financing can spread investment costs over time, while repayment and maintenance extend beyond the construction period.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which outcome would you track in each state after the loan is disbursed?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">ADB</span> <span class="chip">State projects</span> <span class="chip">Development finance</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348278&amp;lang=1&amp;reg=3">PIB, 11 Dec</a>.</p>
+      </article>
+      <article id="delhi-resolution">
+        <p class="tag">04 / India · Representation</p>
+        <h2>Delhi Assembly voices support for women’s quota and delimitation bills</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Delhi’s Assembly adopted a resolution by voice vote in a special sitting. The capital is a Union Territory with a legislature. Its vote records political support separately from the state resolutions that had already met the constitutional threshold on Thursday. A presidential assent record would establish the next legal step.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Since the 10 December brief recorded the 14-state threshold, Delhi’s legislature has separately expressed support.</dd>
+          <dt>Why it matters</dt><dd>Counting a Union Territory as another state would misstate the constitutional process.</dd>
+          <dt>India's stance</dt><dd>The resolution gives Delhi legislators a public record of their position on changes affecting representation.</dd>
+          <dt>Competing viewpoints</dt><dd>The Delhi government welcomed the sitting as a statement on equality. AAP questioned its constitutional purpose.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What does the Delhi Assembly record establish, and where would you look to verify presidential assent?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Voice vote</span> <span class="chip">Union Territory</span> <span class="chip">Representation</span></p>
+        <p class="source">Sources: <a href="https://ddindia.co.in/2026/12/delhi-assembly-ratifies-delimitation-bills-linked-to-womens-quota-by-voice-vote/">DD India, 11 Dec</a>; <a href="https://indianexpress.com/article/cities/delhi/delhi-assembly-women-quota-bill-aap-pr-exercise-11001180/">The Indian Express, 11 Dec</a>.</p>
+      </article>
+      <article id="uk-output">
+        <p class="tag">05 / World economy</p>
+        <h2>UK economy records no growth in October</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Britain’s monthly GDP estimate was flat in October after a 0.2% increase in September. Across the three months ending in October, output rose 0.6%. The different results describe different time periods. Growth in technology-related services coexisted with weakness in parts of manufacturing and consumer-facing business.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Friday’s release gave the first monthly estimate of October output.</dd>
+          <dt>Why it matters</dt><dd>A single flat month and a growing quarter can both accurately describe the same economy.</dd>
+          <dt>India's stance</dt><dd>Indian firms selling services in Britain need to examine demand in their own industries as well as the national figure.</dd>
+          <dt>Competing viewpoints</dt><dd>Monthly data offer speed, while a three-month average reduces the influence of temporary swings.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> How would you explain the two growth figures without implying that one cancels the other?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">GDP</span> <span class="chip">Services</span> <span class="chip">Manufacturing</span></p>
+        <p class="source">Sources: <a href="https://www.reuters.com/world/uk/uk-economy-shows-no-growth-october-2026-12-11/">Reuters, 11 Dec</a>; <a href="https://www.thetimes.com/business/economics/article/uk-economy-stalled-in-october-nr25b2pd0">The Times, 11 Dec</a>.</p>
+      </article>
+      <article id="rupee-recovery">
+        <p class="tag">06 / Markets · Currency</p>
+        <h2>Rupee closes at 92.42 per dollar and gains over the week</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The rupee ended Friday at 92.42 per dollar, stronger than Thursday’s 92.765 close. Reuters reported a weekly gain of about 0.6% and described softer crude prices and foreign-bank dollar sales. Those observations help explain the session, although the closing rate alone cannot isolate the effect of any one flow.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The rupee recovered after the decline recorded in the previous edition.</dd>
+          <dt>Why it matters</dt><dd>Oil prices affect the dollar cost of India’s imports, while financial flows can move the exchange rate over shorter periods.</dd>
+          <dt>India's stance</dt><dd>An Indian importer with a dollar invoice pays fewer rupees at Friday’s closing rate than at Thursday’s.</dd>
+          <dt>Competing viewpoints</dt><dd>A stronger rupee can ease import costs but reduces the rupee value of an unhedged exporter’s dollar receipts.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Compare the effect of the same exchange-rate move on a fuel buyer and a services exporter.</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Exchange rate</span> <span class="chip">Crude oil</span> <span class="chip">Capital flows</span></p>
+        <p class="source">Source: <a href="https://www.reuters.com/world/india/rupees-anti-ai-trade-tailwind-offers-buffer-against-biggest-dollar-surge-this-2026-12-11/">Reuters, 11 Dec</a>.</p>
+      </article>
+      <article id="world-chess-title">
+        <p class="tag">07 / Sport · Chess</p>
+        <h2>Game 13 draw gives Sindarov the world title against Gukesh</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Javokhir Sindarov secured the world chess title by drawing the thirteenth game in Geneva. The result, covered in Friday’s Indian press, made the score 7½–5½. D Gukesh needed to win to keep the match alive. The draw settled the championship with a scheduled game to spare.</p>
+        <dl>
+          <dt>What happened?</dt><dd>After winning game 12, Sindarov defended the draw he needed in Thursday’s deciding game.</dd>
+          <dt>Why it matters</dt><dd>The match score changed the value of taking risks for each player.</dd>
+          <dt>India's stance</dt><dd>The result ends Gukesh’s reign as defending champion and gives Indian players a close example of defending a difficult position.</dd>
+          <dt>Competing viewpoints</dt><dd>Gukesh had to preserve winning chances, while exchanges that simplified the position could suit Sindarov.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> How could both players make rational choices while pursuing different outcomes in the same position?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Match strategy</span> <span class="chip">Geneva</span> <span class="chip">World title</span></p>
+        <p class="source">Sources: <a href="https://www.reuters.com/world/chess-uzbekistans-sindarov-beats-gukesh-become-19th-world-champion-2026-12-10/">Reuters, 10 Dec</a>; <a href="https://indianexpress.com/article/sports/chess/javokhir-sindarov-19th-world-chess-champion-beat-gukesh-geneva-11000209/">The Indian Express, 11 Dec</a>.</p>
+      </article>
+      <article id="delhi-air">
+        <p class="tag">08 / Environment · Monitoring</p>
+        <h2>Delhi monitors report poor air on Friday morning</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Friday morning’s air readings showed substantial variation across Delhi. India Today reported that the air-quality early-warning system put the city in the poor category, with some stations in the very poor range. A separate private dashboard reported 345. A reading needs its source, location and time to be meaningful.</p>
+        <dl>
+          <dt>What happened?</dt><dd>Morning reports drew on different monitoring systems, which gave different descriptions of conditions.</dd>
+          <dt>Why it matters</dt><dd>A citywide figure can conceal neighbourhood exposure, and different averaging periods complicate comparisons.</dd>
+          <dt>India's stance</dt><dd>Delhi residents and public agencies use station data to understand conditions across the capital.</dd>
+          <dt>Competing viewpoints</dt><dd>A single figure makes a bulletin easy to read, while station-level figures better describe conditions along a particular journey.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What labels would you put next to an AQI reading before sharing it?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Air quality</span> <span class="chip">Monitoring</span> <span class="chip">Delhi</span></p>
+        <p class="source">Sources: <a href="https://www.indiatoday.in/science/story/delhi-weather-aqi-pollution-fog-rain-december-winter-western-disturbance-imd-3058878-2026-12-11">India Today, 11 Dec</a>; <a href="https://www.business-standard.com/amp/india-news/delhi-s-air-quality-dips-as-aqi-rises-to-345-light-rain-likely-today-126121100145_1.html">Business Standard, 11 Dec</a>.</p>
+      </article>
+      <article id="railway-housing">
+        <p class="tag">09 / Energy · Infrastructure</p>
+        <h2>Railways identifies nearly three lakh residential connections for piped gas</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> The railways ministry reported on Friday that it had identified nearly 300,000 residential connections for a potential switch to piped natural gas. The announcement followed a meeting on 10 December with gas suppliers and regulators. The number measures the scale under consideration. Households receiving service would be a separate count.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The ministry described the first phase of planning for railway colonies and other eligible sites.</dd>
+          <dt>Why it matters</dt><dd>Connecting homes requires local distribution networks, metering and arrangements for ongoing supply.</dd>
+          <dt>India's stance</dt><dd>Railway colonies offer a concentrated group of potential users, but network access differs by location.</dd>
+          <dt>Competing viewpoints</dt><dd>Pipelines can reduce cylinder handling, while installation costs and the ability to maintain supply affect the value to households.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> Which milestone would show a colony had moved from the project list into service?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Piped gas</span> <span class="chip">Railway colonies</span> <span class="chip">Energy supply</span></p>
+        <p class="source">Source: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348388&amp;lang=1&amp;reg=48">PIB, 11 Dec</a>.</p>
+      </article>
+      <article id="handicraft-awards">
+        <p class="tag">10 / Culture · Livelihoods</p>
+        <h2>President presents 2025 national handicraft awards in New Delhi</h2>
+        <p class="summary"><span class="label">In ~50 words:</span> Droupadi Murmu presented the Shilp Guru and National Handicrafts Awards for 2025 at a ceremony on 11 December 2026. The distinction between the award year and the presentation date matters when looking up recipients. The occasion also raises a practical question about how experienced craftspeople pass skills to apprentices.</p>
+        <dl>
+          <dt>What happened?</dt><dd>The President recognised artisans at Friday’s presentation in New Delhi.</dd>
+          <dt>Why it matters</dt><dd>Many craft techniques depend on sustained practice with an experienced maker.</dd>
+          <dt>India's stance</dt><dd>For Indian craft communities, recognition can draw attention to both skilled work and the livelihoods that sustain it.</dd>
+          <dt>Competing viewpoints</dt><dd>Awards can introduce artisans to a wider public, while steady orders and paid apprenticeships determine whether a workshop can train successors.</dd>
+        </dl>
+        <p class="cue"><strong>Discussion cue:</strong> What would you ask an award-winning artisan to understand how the next generation learns the craft?</p>
+        <p class="explore"><strong>Explore:</strong> <span class="chip">Handicrafts</span> <span class="chip">Apprenticeship</span> <span class="chip">Shilp Guru</span></p>
+        <p class="source">Source: <a href="https://www.presidentofindia.gov.in/press_releases/president-india-presents-shilp-guru-and-national-handicrafts-awards-year-2025">President’s Secretariat, 11 Dec</a>.</p>
+      </article>
+    </section>
+
+    <section class="revision" aria-labelledby="revision-title">
+      <h2 id="revision-title">60-second revision: three useful connections</h2>
+      <ol>
+        <li><strong>Compared with 10 December:</strong> The rupee moved from 92.765 to 92.42 per dollar as oil prices eased, reversing Thursday’s decline.</li>
+        <li><strong>Measuring delivery:</strong> Test the Prague trade target against future trade figures and the ADB loans against completed work in each of the three states.</li>
+        <li><strong>Choosing the right period:</strong> British output was flat in October but grew over three months, just as Delhi’s morning air readings describe a shorter window than a full-day average.</li>
+      </ol>
+    </section>
+  <div class="endlinks" role="navigation" aria-label="Edition navigation"><a rel="prev" href="10december2026.html">← 10 December</a><a class="archive-link" href="../index.html#archive">Archive</a></div>
+  </main>
+
+  <footer>
+    <div class="wrap">Prepared for Group Discussion, Lecturette and Personal Interview on 11 December 2026. Summaries and viewpoints are original study notes, not reproductions of linked reporting. Follow source updates before quoting figures; political accusations and sabotage attributions remain attributed claims.</div>
+  </footer>
+</body>
+</html>
